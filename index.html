@@ -1,0 +1,784 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0f1222">
+<title>GED Prep TX — Practice Tests</title>
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="GED Prep">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
+<link rel="manifest" href="manifest.webmanifest">
+<style>
+:root{--bg:#0f1222;--bg2:#171b31;--card:#1d2240;--card2:#252b4f;--text:#eef0ff;--muted:#a3a8cc;--line:#323866;
+--accent:#7c5cff;--accent2:#22d3ee;--good:#22c55e;--bad:#ef4444;--warn:#f59e0b;--shadow:0 10px 30px rgba(0,0,0,.35);
+--math:#6d7cff;--rla:#ec4899;--social:#f59e0b;--science:#10b981;--r:18px}
+:root.light{--bg:#f4f5fb;--bg2:#eceefa;--card:#ffffff;--card2:#f1f2fb;--text:#151833;--muted:#5d6288;--line:#dde0f2;--shadow:0 8px 24px rgba(30,35,90,.10)}
+[hidden]{display:none!important}
+.nojs{margin:18px 0;padding:18px;border-radius:18px;border:2px solid #7c5cff;background:#1d2240;color:#eef0ff;font-size:17px;line-height:1.5}.nojs a{color:#22d3ee;font-weight:800;word-break:break-all}.nojs b{font-size:19px}
+
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;background:var(--bg);color:var(--text);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,Inter,sans-serif}
+button{font:inherit;color:inherit;cursor:pointer}
+.app{max-width:760px;margin:0 auto;padding:0 16px 96px;min-height:100vh}
+header.top{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:10px;padding:14px 16px;margin:0 -16px 8px;background:color-mix(in srgb,var(--bg) 85%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:.2px;font-size:18px;flex:1;background:none;border:0;padding:0;text-align:left}
+.logo .mark{width:36px;height:36px;border-radius:11px;display:grid;place-items:center;background:linear-gradient(135deg,var(--accent),var(--accent2));color:#fff;font-weight:900;font-size:14px;box-shadow:var(--shadow)}
+.logo small{display:block;font-weight:600;color:var(--muted);font-size:11.5px;letter-spacing:.4px;text-transform:uppercase;margin-top:-3px}
+.iconbtn{min-width:44px;height:44px;border-radius:14px;border:1px solid var(--line);background:var(--card);display:grid;place-items:center;font-size:18px;padding:0 10px}
+h1{font-size:28px;line-height:1.15;margin:18px 0 6px;letter-spacing:-.4px}
+h2{font-size:20px;margin:24px 0 10px}
+h3{font-size:16px;margin:16px 0 6px}
+p.lead{color:var(--muted);margin:0 0 16px}
+.muted{color:var(--muted)}
+.hero{border-radius:24px;padding:20px;margin:10px 0 18px;background:radial-gradient(120% 140% at 0% 0%,color-mix(in srgb,var(--accent) 45%,transparent),transparent 55%),radial-gradient(120% 140% at 100% 100%,color-mix(in srgb,var(--accent2) 35%,transparent),transparent 55%),var(--card);border:1px solid var(--line);box-shadow:var(--shadow)}
+.hero h1{margin-top:0}
+.stats{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
+.pill{display:inline-flex;align-items:center;gap:6px;padding:6px 12px;border-radius:999px;background:var(--card2);border:1px solid var(--line);font-size:13.5px;font-weight:600}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media(max-width:330px){.grid{grid-template-columns:1fr}}
+.subj{position:relative;text-align:left;border:1px solid var(--line);border-radius:var(--r);padding:16px;background:var(--card);box-shadow:var(--shadow);min-height:128px;overflow:hidden;transition:transform .12s}
+.subj:active{transform:scale(.98)}
+.subj::before{content:"";position:absolute;inset:0 0 auto 0;height:5px;background:var(--c)}
+.subj .ico{font-size:26px;width:46px;height:46px;border-radius:14px;display:grid;place-items:center;background:color-mix(in srgb,var(--c) 20%,transparent);margin-bottom:8px}
+.subj b.t{display:block;font-size:16.5px}
+.subj .sub{color:var(--muted);font-size:13px}
+.bar{height:8px;border-radius:99px;background:var(--card2);overflow:hidden;margin-top:10px}
+.bar>i{display:block;height:100%;border-radius:99px;background:var(--c,var(--accent))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:16px;box-shadow:var(--shadow);margin:12px 0}
+.btn{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;min-height:54px;border-radius:16px;border:1px solid var(--line);background:var(--card2);font-weight:700;padding:12px 16px;margin:8px 0;font-size:16px}
+.btn.primary{background:linear-gradient(135deg,var(--accent),color-mix(in srgb,var(--accent) 60%,var(--accent2)));border:0;color:#fff;box-shadow:0 8px 20px color-mix(in srgb,var(--accent) 40%,transparent)}
+.btn.ghost{background:transparent}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+.btn .desc{font-weight:500;font-size:13px;opacity:.8}
+.modebtn{flex-direction:column;align-items:flex-start;text-align:left}
+.row{display:flex;gap:10px}.row>*{flex:1}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0}
+.chip{border:1px solid var(--line);background:var(--card2);border-radius:999px;padding:10px 14px;font-weight:600;font-size:14px;min-height:44px}
+.linkbtn{background:none;border:0;color:var(--accent2);font-weight:700;padding:8px 0;min-height:44px}
+/* quiz */
+.qhead{display:flex;align-items:center;gap:10px;margin:8px 0}
+.qhead .count{font-weight:700}
+.timer{margin-left:auto;font-variant-numeric:tabular-nums;font-weight:800;padding:6px 12px;border-radius:12px;background:var(--card2);border:1px solid var(--line)}
+.timer.low{background:color-mix(in srgb,var(--bad) 25%,var(--card2));border-color:var(--bad)}
+.progress{height:6px;border-radius:99px;background:var(--card2);overflow:hidden}
+.progress>i{display:block;height:100%;background:linear-gradient(90deg,var(--accent),var(--accent2));transition:width .25s}
+.tools{display:flex;gap:8px;margin:10px 0;flex-wrap:wrap}
+.tools button{border:1px solid var(--line);background:var(--card);border-radius:12px;padding:8px 12px;min-height:44px;font-weight:600;font-size:14px}
+.tools button.on{border-color:var(--warn);color:var(--warn)}
+.passage{background:var(--card2);border:1px solid var(--line);border-radius:14px;padding:14px;margin:10px 0;max-height:46vh;overflow:auto;font-size:15px}
+.passage h4{margin:0 0 8px;font-size:14px;text-transform:uppercase;letter-spacing:.5px;color:var(--muted)}
+.passage p{margin:0 0 10px}
+details.pwrap>summary{cursor:pointer;font-weight:700;color:var(--accent2);padding:8px 0;min-height:44px;list-style:none}
+table.dt{border-collapse:collapse;width:100%;font-size:14.5px;margin:6px 0}
+table.dt th,table.dt td{border:1px solid var(--line);padding:7px 10px;text-align:left}
+table.dt th{background:color-mix(in srgb,var(--accent) 18%,transparent)}
+.qtext{font-size:18px;font-weight:600;margin:14px 0}
+.topic{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.6px;color:var(--muted)}
+.choice{display:flex;align-items:flex-start;gap:12px;width:100%;text-align:left;padding:14px;margin:10px 0;border-radius:14px;border:2px solid var(--line);background:var(--card);min-height:56px;font-size:16px;transition:border-color .1s,background .1s}
+.choice .key{flex:0 0 30px;height:30px;border-radius:9px;display:grid;place-items:center;background:var(--card2);font-weight:800;font-size:14px}
+.choice.sel{border-color:var(--accent);background:color-mix(in srgb,var(--accent) 12%,var(--card))}
+.choice.sel .key{background:var(--accent);color:#fff}
+.choice.right{border-color:var(--good);background:color-mix(in srgb,var(--good) 14%,var(--card))}
+.choice.right .key{background:var(--good);color:#fff}
+.choice.wrong{border-color:var(--bad);background:color-mix(in srgb,var(--bad) 12%,var(--card))}
+.choice.wrong .key{background:var(--bad);color:#fff}
+.multi .key{border-radius:6px}
+.hint{font-size:13.5px;color:var(--muted);margin-top:-6px}
+select.dd,input.fill{font:inherit;font-size:17px;color:var(--text);background:var(--card);border:2px solid var(--accent);border-radius:12px;padding:10px 12px;min-height:50px;max-width:100%}
+select.dd{margin:4px 2px}
+input.fill{width:100%;margin-top:6px}
+.ddline{font-size:17px;line-height:2.4}
+.feedback{border-radius:14px;padding:14px;margin:12px 0;border:1px solid}
+.feedback.ok{border-color:var(--good);background:color-mix(in srgb,var(--good) 12%,transparent)}
+.feedback.no{border-color:var(--bad);background:color-mix(in srgb,var(--bad) 10%,transparent)}
+.feedback b{display:block;margin-bottom:4px}
+.navbar{position:fixed;left:0;right:0;bottom:0;z-index:15;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(12px);border-top:1px solid var(--line);padding:10px 16px calc(10px + env(safe-area-inset-bottom))}
+.navbar .inner{max-width:760px;margin:0 auto;display:flex;gap:10px}
+.navbar .btn{margin:0}
+.navbar .btn.small{flex:0 0 64px}
+.qgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(48px,1fr));gap:8px}
+.qgrid button{min-height:48px;border-radius:12px;border:1px solid var(--line);background:var(--card2);font-weight:700}
+.qgrid button.ans{background:color-mix(in srgb,var(--accent) 30%,var(--card2))}
+.qgrid button.flag{outline:2px solid var(--warn)}
+.qgrid button.cur{border:2px solid var(--accent2)}
+/* results */
+.score{text-align:center;padding:24px 16px}
+.ring{width:170px;height:170px;margin:0 auto;border-radius:50%;display:grid;place-items:center;background:conic-gradient(var(--rc) calc(var(--p)*1%),var(--card2) 0)}
+.ring>div{width:136px;height:136px;border-radius:50%;background:var(--card);display:grid;place-items:center;align-content:center}
+.ring .big{font-size:44px;font-weight:900;line-height:1}
+.ring .small{font-size:12px;color:var(--muted);font-weight:700;letter-spacing:.5px}
+.badge{display:inline-block;margin-top:12px;padding:6px 14px;border-radius:999px;font-weight:800}
+.badge.pass{background:color-mix(in srgb,var(--good) 20%,transparent);color:var(--good)}
+.badge.fail{background:color-mix(in srgb,var(--bad) 18%,transparent);color:var(--bad)}
+.badge.cr{background:color-mix(in srgb,var(--accent2) 20%,transparent);color:var(--accent2)}
+.trow{margin:12px 0}
+.trow .lbl{display:flex;justify-content:space-between;font-weight:600;font-size:14.5px}
+.trow.weak .lbl{color:var(--bad)}
+.weaktag{font-size:11px;font-weight:800;background:var(--bad);color:#fff;border-radius:6px;padding:2px 6px;margin-left:6px}
+.rev{border-left:4px solid var(--line);padding:10px 12px;margin:10px 0;background:var(--card2);border-radius:10px}
+.rev.ok{border-left-color:var(--good)}.rev.no{border-left-color:var(--bad)}
+.rev summary{cursor:pointer;font-weight:600}
+.hist{display:flex;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}
+.hist .sc{font-weight:900;font-size:20px;min-width:52px;text-align:center;border-radius:12px;padding:6px;background:var(--card2)}
+.info p,.info li{font-size:15.5px}
+.info ul{padding-left:20px}
+.src{font-size:13px;color:var(--muted);word-break:break-word}
+.src a{color:var(--accent2)}
+/* modals */
+.modal{position:fixed;inset:0;z-index:50;background:rgba(5,6,15,.6);display:flex;align-items:flex-end;justify-content:center}
+.sheet{background:var(--card);width:100%;max-width:520px;max-height:88vh;overflow:auto;border-radius:22px 22px 0 0;padding:18px 16px calc(18px + env(safe-area-inset-bottom));border:1px solid var(--line);box-shadow:var(--shadow)}
+@media(min-width:700px){.modal{align-items:center}.sheet{border-radius:22px}}
+.sheet .shead{display:flex;align-items:center;margin-bottom:10px}.sheet .shead h3{flex:1;margin:0}
+.calc .disp{background:var(--card2);border-radius:14px;padding:12px;text-align:right;margin-bottom:10px;border:1px solid var(--line)}
+.calc .expr{min-height:24px;color:var(--muted);font-size:15px;word-break:break-all}
+.calc .res{font-size:30px;font-weight:800;min-height:40px;word-break:break-all}
+.calc .keys{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}
+.calc .keys button{min-height:54px;border-radius:14px;border:1px solid var(--line);background:var(--card2);font-weight:700;font-size:18px}
+.calc .keys .op{background:color-mix(in srgb,var(--accent) 22%,var(--card2))}
+.calc .keys .eq{background:var(--accent);color:#fff;border:0}
+.fs table{width:100%;border-collapse:collapse;font-size:14.5px}
+.fs td{border-bottom:1px solid var(--line);padding:8px 4px;vertical-align:top}
+.fs td:first-child{font-weight:700;width:42%}
+.toast{position:fixed;left:50%;bottom:90px;transform:translateX(-50%);background:var(--card2);border:1px solid var(--line);padding:10px 16px;border-radius:12px;z-index:60;box-shadow:var(--shadow)}
+.footer{margin-top:28px;font-size:12.5px;color:var(--muted);text-align:center}
+</style>
+</head>
+<body>
+<div class="app">
+ <header class="top">
+  <button class="logo" onclick="go('home')" aria-label="Home"><span class="mark">GED</span><span>Prep TX<small>Practice tests</small></span></button>
+  <button class="iconbtn" id="infoBtn" onclick="go('info')" aria-label="Texas GED info">ℹ️</button>
+  <button class="iconbtn" id="themeBtn" onclick="toggleTheme()" aria-label="Toggle dark or light mode">🌙</button>
+ </header>
+ <main id="view"><div class="nojs" id="nojs"><b>📱 This preview can't run the app.</b><br>Open it in Safari or Chrome instead:<br><a href="https://madgenius9.github.io/ged-prep-tx/">https://madgenius9.github.io/ged-prep-tx/</a><br><span style="font-size:14px;opacity:.8">Tip: in Safari tap Share → Add to Home Screen to keep it like an app.</span></div></main>
+</div>
+<div id="nav" class="navbar" hidden><div class="inner" id="navInner"></div></div>
+<div id="modal" class="modal" hidden onclick="if(event.target===this)closeModal()"><div class="sheet" id="sheet"></div></div>
+<script>
+// Original practice questions written for this app. Not official GED items.
+// Types: mc (answer = index), multi (answer = [indices]), dropdown (q has {{}} blank, answer = index),
+// fill (answer = {num, tol} or {text:[...]})
+const PASSAGES = {
+ rla_roof: {title:"Rooftop Farms Take Root", html:`
+<p><b>1</b> In many crowded cities, open land is hard to find and expensive to buy. Yet above the streets, thousands of flat rooftops sit empty. A growing number of organizations are turning these unused spaces into small farms that grow vegetables, herbs, and even honey.</p>
+<p><b>2</b> Supporters point to several benefits. Plants on a roof absorb sunlight that would otherwise heat the building, which can lower summer cooling costs. Soil and plants also soak up rainwater, reducing the amount that rushes into storm drains during heavy storms. In addition, food grown on a rooftop travels only a few floors to reach a nearby market, rather than hundreds of miles by truck.</p>
+<p><b>3</b> Rooftop farming is not without challenges. Before a single seed is planted, engineers must confirm that a roof can support the heavy weight of wet soil. Water must be pumped up to the plants, and strong winds can damage crops. Because of these costs, most rooftop farms remain small compared with traditional farms.</p>
+<p><b>4</b> Still, many city residents value what these gardens offer beyond food. Volunteers learn to grow their own meals, schools bring students for hands-on science lessons, and neighbors who once passed each other in silence now work side by side. For these communities, the harvest includes more than tomatoes.</p>`},
+ rla_diner: {title:"Closing Time (fiction)", html:`
+<p>Marisol wiped the counter for the third time, though it had been clean for an hour. Outside the diner window, the sky over the highway had gone the color of a bruise. Mr. Dale, the owner, counted the register drawer slowly, the way he did everything.</p>
+<p>"You can head out, kid," he said without looking up. "Storm's coming."</p>
+<p>"I'll finish the mugs," Marisol said. She did not tell him that the bus she needed had stopped running at six, or that the walk home was two miles along the frontage road. She lined the mugs up on the shelf, handles all facing the same direction, as if neatness could hold the weather back.</p>
+<p>Mr. Dale closed the drawer and finally looked at her. He looked at the mugs, then at the dark window, then back at her. Without a word, he took his truck keys from the hook by the door and jingled them once.</p>
+<p>"Mugs'll keep," he said. "Get your jacket."</p>`},
+ rla_skate: {title:"Two Letters About a Skate Park", html:`
+<p><b>Letter 1 — Council Member Ortiz</b></p>
+<p>Our city should build a skate park in Lakeview Park. Right now, teens skate in parking lots and on the steps downtown, where they risk injury and often receive tickets. In a survey of 400 local high school students, 62 percent said they would use a skate park at least once a week. The nearby town of Riverton built a skate park in 2019 and has reported fewer vandalism complaints downtown since then. The project would cost $350,000, and a $150,000 state recreation grant would cover part of that cost.</p>
+<p><b>Letter 2 — Resident T. Hale</b></p>
+<p>The city has more pressing needs. The public pool on Fifth Street has been closed for two summers because it needs about $200,000 in repairs. Skate parks can also bring noise late at night, and several homes border Lakeview Park. As for Riverton, the drop in complaints may have more to do with the extra police patrols the town added that same year. I am not against skaters, but we should fix what we already have before we build something new.</p>`},
+ rla_memo: {title:"Workplace Memo", html:`
+<p><b>To:</b> All Staff<br><b>From:</b> Dana Ruiz, Office Manager<br><b>Re:</b> New Parking Policy</p>
+<p>The following memo contains blanks. Choose the option that correctly completes each sentence.</p>`},
+ ss_preamble: {title:"Preamble to the U.S. Constitution (1787)", html:`
+<p>"We the People of the United States, in Order to form a more perfect Union, establish Justice, insure domestic Tranquility, provide for the common defence, promote the general Welfare, and secure the Blessings of Liberty to ourselves and our Posterity, do ordain and establish this Constitution for the United States of America."</p>`},
+ ss_decl: {title:"Declaration of Independence (1776), excerpt", html:`
+<p>"We hold these truths to be self-evident, that all men are created equal, that they are endowed by their Creator with certain unalienable Rights, that among these are Life, Liberty and the pursuit of Happiness.—That to secure these rights, Governments are instituted among Men, deriving their just powers from the consent of the governed..."</p>`},
+ ss_unemp: {title:"Unemployment Rate, Country X (hypothetical data)", html:`
+<table class="dt"><tr><th>Year</th><th>Unemployment rate</th></tr>
+<tr><td>2016</td><td>5.0%</td></tr><tr><td>2017</td><td>4.4%</td></tr><tr><td>2018</td><td>3.9%</td></tr>
+<tr><td>2019</td><td>3.7%</td></tr><tr><td>2020</td><td>8.1%</td></tr><tr><td>2021</td><td>5.4%</td></tr></table>`},
+ ss_budget: {title:"Town of Millbrook Budget (hypothetical)", html:`
+<table class="dt"><tr><th>Category</th><th>Spending</th></tr>
+<tr><td>Public safety</td><td>$4,000,000</td></tr><tr><td>Roads</td><td>$2,500,000</td></tr>
+<tr><td>Parks</td><td>$1,000,000</td></tr><tr><td>Library</td><td>$500,000</td></tr>
+<tr><td>Administration</td><td>$2,000,000</td></tr><tr><td><b>Total</b></td><td><b>$10,000,000</b></td></tr></table>`},
+ sci_plant: {title:"Fertilizer Experiment", html:`
+<p>A student grew 4 groups of bean plants. Every group got the same soil, the same amount of water, and the same light. Only the amount of fertilizer changed. After 3 weeks she measured the average height.</p>
+<table class="dt"><tr><th>Group</th><th>Fertilizer per week</th><th>Average height</th></tr>
+<tr><td>A</td><td>0 g</td><td>10 cm</td></tr><tr><td>B</td><td>5 g</td><td>14 cm</td></tr>
+<tr><td>C</td><td>10 g</td><td>18 cm</td></tr><tr><td>D</td><td>20 g</td><td>12 cm</td></tr></table>`},
+ sci_alt: {title:"Air Temperature and Altitude", html:`
+<p>On a calm day, a weather balloon recorded these air temperatures as it rose.</p>
+<table class="dt"><tr><th>Altitude</th><th>Temperature</th></tr>
+<tr><td>0 km (ground)</td><td>20°C</td></tr><tr><td>1 km</td><td>13.5°C</td></tr>
+<tr><td>2 km</td><td>7°C</td></tr><tr><td>3 km</td><td>0.5°C</td></tr></table>`},
+ sci_deer: {title:"Deer Population on an Island", html:`
+<p>Deer were brought to a small island with plenty of plants and no predators. Scientists counted them every 5 years.</p>
+<table class="dt"><tr><th>Year</th><th>Deer</th></tr><tr><td>0</td><td>20</td></tr><tr><td>5</td><td>80</td></tr>
+<tr><td>10</td><td>310</td></tr><tr><td>15</td><td>520</td></tr><tr><td>20</td><td>540</td></tr><tr><td>25</td><td>530</td></tr></table>`},
+ math_sales: {title:"Weekly Smoothie Sales", html:`
+<table class="dt"><tr><th>Day</th><th>Smoothies sold</th></tr><tr><td>Monday</td><td>120</td></tr>
+<tr><td>Tuesday</td><td>90</td></tr><tr><td>Wednesday</td><td>150</td></tr><tr><td>Thursday</td><td>110</td></tr></table>`},
+};
+
+const RAW = {
+math: [
+ ["mc","Number Sense","A phone plan costs $45 per month plus $0.10 for each text over 200. Luis sends 260 texts this month. What is his bill?",["$51.00","$71.00","$45.60","$26.00"],0,"He sent 260 − 200 = 60 extra texts. 60 × $0.10 = $6.00. $45 + $6 = $51.00."],
+ ["fill","Number Sense","What is 15% of 80?",null,{num:12},"15% = 0.15. 0.15 × 80 = 12."],
+ ["mc","Number Sense","A $64 jacket is on sale for 25% off. What is the sale price?",["$48","$16","$39","$56"],0,"25% of 64 is 16. 64 − 16 = $48."],
+ ["mc","Number Sense","Which list is ordered from least to greatest?",["−2/3, −0.5, 0.3, 1/3","−0.5, −2/3, 0.3, 1/3","−2/3, −0.5, 1/3, 0.3","0.3, 1/3, −0.5, −2/3"],0,"−2/3 ≈ −0.667 is smallest, then −0.5. 0.3 is less than 1/3 ≈ 0.333.",{noShuffle:true}],
+ ["fill","Number Sense","Evaluate 3⁴.",null,{num:81},"3 × 3 × 3 × 3 = 81."],
+ ["fill","Number Sense","Evaluate √144 + 2³.",null,{num:20},"√144 = 12 and 2³ = 8. 12 + 8 = 20."],
+ ["fill","Number Sense","A recipe uses 3 cups of flour for every 2 cups of sugar. How many cups of sugar go with 9 cups of flour?",null,{num:6},"9 is 3 times 3, so multiply sugar by 3: 2 × 3 = 6 cups."],
+ ["mc","Number Sense","Which is the better buy: a 12-ounce bag of chips for $3.00 or a 20-ounce bag for $4.40?",["The 20-ounce bag, at $0.22 per ounce","The 12-ounce bag, at $0.25 per ounce","They cost the same per ounce","The 12-ounce bag, at $0.22 per ounce"],0,"$3.00 ÷ 12 = $0.25 per ounce. $4.40 ÷ 20 = $0.22 per ounce. The 20-ounce bag is cheaper per ounce."],
+ ["mc","Number Sense","Which shows 0.00045 in scientific notation?",["4.5 × 10⁻⁴","4.5 × 10⁴","45 × 10⁻⁵","4.5 × 10⁻³"],0,"Move the decimal 4 places right to get 4.5, so the exponent is −4. (45 × 10⁻⁵ is equal in value but is not proper scientific notation because 45 is not between 1 and 10.)"],
+ ["fill","Number Sense","Evaluate |−7| − |3|.",null,{num:4},"|−7| = 7 and |3| = 3. 7 − 3 = 4."],
+ ["fill","Number Sense","A driver travels 210 miles in 3.5 hours. What is the average speed in miles per hour?",null,{num:60},"Speed = distance ÷ time = 210 ÷ 3.5 = 60 mph."],
+ ["fill","Algebra","Solve for x: 3x + 7 = 25",null,{num:6},"Subtract 7: 3x = 18. Divide by 3: x = 6."],
+ ["mc","Algebra","Solve for x: 2(x − 4) = 3x + 1",["x = −9","x = 9","x = −3","x = 7"],0,"2x − 8 = 3x + 1. Subtract 2x: −8 = x + 1. Subtract 1: x = −9."],
+ ["fill","Algebra","Evaluate 2a² − 3b when a = −3 and b = 4.",null,{num:6},"a² = 9, so 2(9) = 18. 3b = 12. 18 − 12 = 6."],
+ ["mc","Algebra","Simplify (3x + 2) − (x − 5).",["2x + 7","2x − 3","4x − 3","2x + 3"],0,"Distribute the minus sign: 3x + 2 − x + 5 = 2x + 7."],
+ ["mc","Algebra","Which is the factored form of x² + 5x + 6?",["(x + 2)(x + 3)","(x + 1)(x + 6)","(x − 2)(x − 3)","(x + 5)(x + 1)"],0,"You need two numbers that multiply to 6 and add to 5: 2 and 3."],
+ ["multi","Algebra","Select ALL solutions of x² − 9 = 0.",["−9","−3","0","3","9"],[1,3],"x² = 9, so x = 3 or x = −3. Both work because (−3)² = 9.",{noShuffle:true}],
+ ["fill","Algebra","What is the slope of the line through (2, 3) and (6, 11)?",null,{num:2},"Slope = (11 − 3) ÷ (6 − 2) = 8 ÷ 4 = 2."],
+ ["dropdown","Algebra","The line y = −2x + 5 crosses the y-axis at y = {{}}.",["5","−2","2","−5"],0,"In y = mx + b, b is the y-intercept. Here b = 5."],
+ ["mc","Algebra","Solve the inequality −2x + 3 > 11.",["x < −4","x > −4","x > 4","x < 4"],0,"Subtract 3: −2x > 8. Divide by −2 and FLIP the sign: x < −4."],
+ ["mc","Algebra","Solve the system: x + y = 10 and x − y = 4.",["x = 7, y = 3","x = 3, y = 7","x = 6, y = 4","x = 8, y = 2"],0,"Add the equations: 2x = 14, so x = 7. Then 7 + y = 10, so y = 3."],
+ ["fill","Algebra","If f(x) = x² − 4x, what is f(5)?",null,{num:5},"f(5) = 25 − 20 = 5."],
+ ["mc","Algebra","A gym charges a $30 joining fee and $15 per month. Which equation gives the total cost C after m months?",["C = 30 + 15m","C = 15 + 30m","C = 45m","C = 30m − 15"],0,"The $30 is paid once; the $15 is paid every month: C = 30 + 15m."],
+ ["mc","Algebra","Which set of ordered pairs represents a function?",["(1, 2), (2, 4), (3, 6), (4, 8)","(1, 2), (1, 3), (2, 4), (3, 5)","(2, 1), (2, 2), (2, 3), (2, 4)","(0, 0), (1, 1), (1, −1), (4, 2)"],0,"In a function, each x-value has only one y-value. Only the first set never repeats an x-value."],
+ ["dropdown","Algebra","x³ · x⁴ = {{}}",["x⁷","x¹²","x¹","2x⁷"],0,"When multiplying with the same base, add the exponents: 3 + 4 = 7."],
+ ["mc","Algebra","The perimeter of a rectangle is P = 2l + 2w. Which formula is solved for w?",["w = (P − 2l) / 2","w = P − 2l","w = (P − l) / 2","w = 2P − 2l"],0,"Subtract 2l: P − 2l = 2w. Divide by 2: w = (P − 2l) / 2."],
+ ["mc","Algebra","Expand (x + 4)(x − 2).",["x² + 2x − 8","x² − 2x − 8","x² + 6x − 8","x² + 2x + 8"],0,"x·x = x², x·(−2) = −2x, 4·x = 4x, 4·(−2) = −8. Combine: x² + 2x − 8."],
+ ["multi","Algebra","Select ALL solutions of x² − x − 12 = 0.",["−4","−3","3","4","12"],[1,3],"Factor: (x − 4)(x + 3) = 0, so x = 4 or x = −3.",{noShuffle:true}],
+ ["fill","Geometry","A rectangular room is 12 feet long and 7 feet wide. What is its area in square feet?",null,{num:84},"Area = length × width = 12 × 7 = 84 sq ft."],
+ ["mc","Geometry","A circle has a radius of 5 cm. Using π ≈ 3.14, what is its area?",["78.5 cm²","31.4 cm²","15.7 cm²","25 cm²"],0,"A = πr² = 3.14 × 25 = 78.5 cm². (31.4 is the circumference.)"],
+ ["fill","Geometry","A circle has a diameter of 10 inches. Using π ≈ 3.14, what is its circumference in inches?",null,{num:31.4,tol:0.05},"C = πd = 3.14 × 10 = 31.4 inches."],
+ ["fill","Geometry","A right triangle has legs of 6 and 8. How long is the hypotenuse?",null,{num:10},"a² + b² = c²: 36 + 64 = 100, so c = √100 = 10."],
+ ["fill","Geometry","A box is 4 ft long, 5 ft wide, and 3 ft tall. What is its volume in cubic feet?",null,{num:60},"V = l × w × h = 4 × 5 × 3 = 60 cubic feet."],
+ ["mc","Geometry","A cylinder has a radius of 3 cm and a height of 10 cm. What is its volume? (π ≈ 3.14)",["282.6 cm³","94.2 cm³","188.4 cm³","900 cm³"],0,"V = πr²h = 3.14 × 9 × 10 = 282.6 cm³."],
+ ["fill","Geometry","Two angles of a triangle measure 40° and 75°. What is the third angle in degrees?",null,{num:65},"The angles of a triangle add to 180°. 180 − 40 − 75 = 65°."],
+ ["fill","Geometry","A triangle has a base of 10 m and a height of 6 m. What is its area in square meters?",null,{num:30},"A = ½ × base × height = ½ × 10 × 6 = 30 m²."],
+ ["fill","Geometry","A square has an area of 49 square inches. What is its perimeter in inches?",null,{num:28},"Each side is √49 = 7 in. Perimeter = 4 × 7 = 28 in."],
+ ["fill","Geometry","On a map, 1 inch = 25 miles. Two towns are 3.2 inches apart on the map. How many miles apart are they?",null,{num:80},"3.2 × 25 = 80 miles."],
+ ["fill","Geometry","What is the total surface area of a cube with sides of 3 cm, in square centimeters?",null,{num:54},"A cube has 6 faces, each 3 × 3 = 9 cm². 6 × 9 = 54 cm²."],
+ ["fill","Data & Graphs","What is the mean of 4, 8, 10, 12, and 16?",null,{num:10},"Sum = 50. 50 ÷ 5 = 10."],
+ ["fill","Data & Graphs","What is the median of 3, 9, 4, 7, 12, 5?",null,{num:6},"Sorted: 3, 4, 5, 7, 9, 12. The two middle numbers are 5 and 7, so the median is (5 + 7) ÷ 2 = 6."],
+ ["fill","Data & Graphs","What is the mode of 2, 5, 5, 7, 8, 8, 8?",null,{num:8},"8 appears the most (3 times)."],
+ ["mc","Data & Graphs","A bag holds 4 red, 6 blue, and 10 green marbles. If you pick one at random, what is the probability it is red?",["1/5","1/4","2/5","4/6"],0,"There are 20 marbles total. 4/20 = 1/5."],
+ ["fill","Data & Graphs","What is the range of 15, 22, 9, 30, 18?",null,{num:21},"Range = greatest − least = 30 − 9 = 21."],
+ ["mc","Data & Graphs","By about what percent did smoothie sales increase from Tuesday to Wednesday?",["About 67%","About 40%","About 60%","About 150%"],0,"Increase = 150 − 90 = 60. Percent increase = 60 ÷ 90 ≈ 0.667, about 67%. (Divide by the ORIGINAL amount, 90.)",{passage:"math_sales"}],
+ ["fill","Data & Graphs","How many smoothies were sold in total from Monday through Thursday?",null,{num:470},"120 + 90 + 150 + 110 = 470.",{passage:"math_sales"}],
+ ["mc","Data & Graphs","You flip two fair coins. What is the probability both land heads?",["1/4","1/2","1/3","3/4"],0,"½ × ½ = ¼. The four outcomes are HH, HT, TH, TT; only one is HH."],
+ ["fill","Data & Graphs","Jada's average on 4 tests is 80. What score does she need on the 5th test to raise her average to 82?",null,{num:90},"She needs 5 × 82 = 410 total points. She has 4 × 80 = 320. 410 − 320 = 90."],
+ ["dropdown","Data & Graphs","A scatter plot shows that students who studied more hours tended to get higher scores. This shows a {{}} correlation.",["positive","negative","zero","perfect inverse"],0,"When both values rise together, the correlation is positive."],
+],
+rla: [
+ ["mc","Reading Informational","Which statement best expresses the central idea of the passage?",["Rooftop farms offer real benefits to cities even though they face practical challenges.","Rooftop farms will soon replace traditional farms.","Engineers do not approve of rooftop farming.","City rooftops are too windy for growing food."],0,"The passage describes benefits (paragraphs 2 and 4) and challenges (paragraph 3), and concludes the farms are still valued. The other choices are either false or too narrow.",{passage:"rla_roof"}],
+ ["mc","Reading Informational","Which detail best supports the idea that rooftop farms can help the environment?",["Soil and plants soak up rainwater, reducing the amount that rushes into storm drains.","Schools bring students for hands-on science lessons.","Open land in cities is expensive to buy.","Neighbors now work side by side."],0,"Reducing storm-drain runoff is an environmental benefit. The other details are about cost or community.",{passage:"rla_roof"}],
+ ["mc","Reading Informational","What is the main purpose of paragraph 3?",["To describe difficulties that limit rooftop farms","To explain how to build a rooftop farm","To argue that rooftop farms should be banned","To compare rooftop farms with community parks"],0,"Paragraph 3 opens with 'Rooftop farming is not without challenges' and lists weight, water, and wind problems.",{passage:"rla_roof"}],
+ ["mc","Vocabulary","As used in paragraph 2, the word 'absorb' most nearly means",["take in","reflect","block out","give off"],0,"The plants take in sunlight that would otherwise heat the building.",{passage:"rla_roof"}],
+ ["mc","Reading Informational","What does the author mean by 'the harvest includes more than tomatoes'?",["The farms also produce community and learning benefits.","The farms grow many kinds of vegetables besides tomatoes.","Tomatoes are the most valuable crop.","The farms sell their food at markets."],0,"Paragraph 4 lists learning, lessons, and neighbors working together — benefits beyond food. The line is figurative.",{passage:"rla_roof"}],
+ ["multi","Reading Informational","Select ALL the challenges of rooftop farming that the passage mentions.",["Roofs must be able to hold the weight of wet soil","Water must be pumped up to the plants","Strong winds can damage crops","Insects spread quickly between roofs","Rooftops get too little sunlight"],[0,1,2],"Paragraph 3 names weight, pumping water, and wind. Insects and lack of sunlight are not mentioned.",{passage:"rla_roof"}],
+ ["mc","Reading Informational","Based on paragraph 3, why do most rooftop farms stay small?",["The added engineering, water, and wind problems make them costly.","Most cities have laws limiting their size.","Volunteers do not want to work on large farms.","Rooftop vegetables do not sell well."],0,"The paragraph says 'Because of these costs, most rooftop farms remain small' right after listing the problems.",{passage:"rla_roof"}],
+ ["mc","Reading Informational","Which best describes the author's attitude toward rooftop farms?",["Generally positive, while admitting their limits","Strongly opposed","Completely neutral, with no opinion shown","Angry about their cost"],0,"The author presents challenges fairly but ends on a hopeful, approving note ('Still, many city residents value...').",{passage:"rla_roof"}],
+ ["mc","Reading Informational","How does paragraph 2 mainly develop the passage?",["By listing benefits that supporters point to","By telling the story of one farmer","By defining scientific terms","By describing the history of farming"],0,"It begins 'Supporters point to several benefits' and lists three of them.",{passage:"rla_roof"}],
+ ["mc","Reading Informational","Which word signals the shift from challenges to the author's final point in paragraph 4?",["Still","Yet","Because","Before"],0,"'Still' signals that, despite the challenges just listed, the farms have value.",{passage:"rla_roof"}],
+ ["mc","Reading Literary","Why does Marisol most likely keep cleaning even though the work is done?",["She is putting off a long walk home in the storm.","Mr. Dale told her she had to stay late.","She wants to impress a customer.","She enjoys cleaning more than anything else."],0,"The story reveals the bus has stopped running and the walk is two miles; she stalls rather than leave.",{passage:"rla_diner"}],
+ ["mc","Reading Literary","The phrase 'the sky ... had gone the color of a bruise' mainly suggests that",["the weather is dark and threatening","the sun is setting peacefully","Marisol has been injured","the diner's windows are dirty"],0,"A bruise is dark purple, so the image suggests storm clouds and danger.",{passage:"rla_diner"}],
+ ["mc","Reading Literary","What does Mr. Dale's final action reveal about him?",["He notices Marisol's problem and quietly offers her a ride.","He is angry that she has not finished the mugs.","He wants her to work late without pay.","He is afraid to drive in the storm."],0,"He looks from the window to her, takes his truck keys, and tells her to get her jacket — a quiet offer of help.",{passage:"rla_diner"}],
+ ["mc","Reading Literary","The detail 'as if neatness could hold the weather back' suggests that Marisol",["feels anxious and tries to control what she can","believes cleaning will stop the storm","is bored at work","wants a promotion"],0,"The 'as if' shows she knows neatness can't stop a storm; it reveals her nervous attempt to feel in control.",{passage:"rla_diner"}],
+ ["mc","Reading Literary","Which detail best shows that Mr. Dale is observant?",["He looked at the mugs, then at the dark window, then back at her.","He counted the register drawer slowly.","He said, 'Storm's coming.'","He kept his keys on a hook by the door."],0,"His glance from the mugs to the window to Marisol shows him putting the clues together.",{passage:"rla_diner"}],
+ ["mc","Reading Literary","Which theme is best supported by the story?",["People can show kindness without making a big speech about it.","Hard work always leads to wealth.","It is dangerous to trust your boss.","Storms are the most powerful force in nature."],0,"Mr. Dale helps Marisol with few words; the story values quiet kindness.",{passage:"rla_diner"}],
+ ["mc","Reading Literary","Why does Marisol NOT tell Mr. Dale about the bus?",["She likely does not want to ask for help or be a burden.","She does not know the bus schedule.","She plans to call a friend.","She wants to stay at the diner all night."],0,"She hides her problem, which suggests pride or not wanting to impose — and it makes Mr. Dale's noticing more meaningful.",{passage:"rla_diner"}],
+ ["mc","Argument","What is Council Member Ortiz's main claim?",["The city should build a skate park in Lakeview Park.","Teens should be ticketed for skating downtown.","The state should pay for all city parks.","Riverton has better parks than our city."],0,"The first sentence of Letter 1 states the claim directly.",{passage:"rla_skate"}],
+ ["mc","Argument","Which evidence in Letter 1 is statistical?",["62 percent of 400 surveyed students said they would use the park weekly.","Teens risk injury on the steps downtown.","Riverton built a skate park in 2019.","The park would be built in Lakeview Park."],0,"A percentage from a survey is statistical evidence.",{passage:"rla_skate"}],
+ ["mc","Argument","How does Hale respond to Ortiz's evidence about Riverton?",["By suggesting a different cause for the drop in complaints","By saying Riverton never built a skate park","By agreeing that skate parks reduce vandalism","By saying Riverton is too far away to matter"],0,"Hale points out that extra police patrols were added the same year, offering an alternative explanation.",{passage:"rla_skate"}],
+ ["mc","Argument","Which statement from the letters is an OPINION rather than a fact?",["The city has more pressing needs.","The pool needs about $200,000 in repairs.","Riverton built a skate park in 2019.","Several homes border Lakeview Park."],0,"'More pressing needs' is a judgment that people could disagree with. The others can be checked.",{passage:"rla_skate"}],
+ ["dropdown","Argument","Hale's main concern is that the city should {{}}.",["repair existing facilities before building new ones","ban skateboarding in the city","build the skate park somewhere else","hire more police officers"],0,"Hale ends: 'we should fix what we already have before we build something new.'",{passage:"rla_skate"}],
+ ["mc","Argument","According to Letter 1, how much of the skate park's cost would NOT be covered by the state grant?",["$200,000","$150,000","$350,000","$500,000"],0,"$350,000 − $150,000 = $200,000. (Interestingly, the same amount Hale says the pool needs.)",{passage:"rla_skate"}],
+ ["mc","Argument","Which topic is discussed in BOTH letters?",["The town of Riverton","The closed public pool","The student survey","The state recreation grant"],0,"Ortiz uses Riverton as evidence, and Hale questions that evidence. The other topics appear in only one letter.",{passage:"rla_skate"}],
+ ["multi","Argument","Select ALL the reasons Hale gives against building the skate park now.",["The public pool still needs repairs","Skate parks can bring late-night noise near homes","Riverton's results may be due to police patrols","Skateboarding causes too many injuries","The student survey was too small"],[0,1,2],"Hale mentions the pool, noise, and the patrols. Hale never mentions injuries or the survey size.",{passage:"rla_skate"}],
+ ["dropdown","Grammar & Editing","Starting next Monday, every employee {{}} in the north lot.",["must park","must parks","must parking","must to park"],0,"After a helping verb like 'must,' use the base form of the verb: 'must park.'",{passage:"rla_memo"}],
+ ["dropdown","Grammar & Editing","The south lot will be reserved for {{}}.",["customers, deliveries, and visitors","customers deliveries and visitors","customers, deliveries, and, visitors","customers; deliveries, and visitors"],0,"Separate items in a series with commas; no comma after 'and,' and no semicolon needed for simple items.",{passage:"rla_memo"}],
+ ["dropdown","Grammar & Editing","If you have a disability parking permit, {{}} the spaces near the front entrance.",["you may continue to use","you continuing to use","continuing to use","and you may continue to use"],0,"The sentence needs a main clause with a subject and verb after the introductory 'If' clause.",{passage:"rla_memo"}],
+ ["dropdown","Grammar & Editing","{{}} will be a short meeting on Friday to answer questions.",["There","Their","They're","Thier"],0,"'There' introduces that something exists. 'Their' shows ownership; 'They're' = they are.",{passage:"rla_memo"}],
+ ["dropdown","Grammar & Editing","Thank you for {{}} cooperation.",["your","you're","yours'","your's"],0,"'Your' shows possession. 'You're' means 'you are.'",{passage:"rla_memo"}],
+ ["dropdown","Grammar & Editing","The north lot is farther from the door. {{}} it has new lighting and a covered walkway.",["However,","Therefore,","For example,","Similarly,"],0,"The second sentence contrasts with the first (a downside, then upsides), so 'However' fits.",{passage:"rla_memo"}],
+ ["dropdown","Grammar & Editing","Each of the players {{}} a new uniform.",["has","have","having","are having"],0,"'Each' is singular, so it takes the singular verb 'has.' Ignore the phrase 'of the players.'"],
+ ["dropdown","Grammar & Editing","Jordan and {{}} went to the job fair together.",["I","me","myself","mine"],0,"Use the subject pronoun. Test it alone: 'I went to the job fair,' not 'me went.'"],
+ ["mc","Grammar & Editing","Which is the best way to fix this run-on sentence? 'The bus was late we missed the start of the movie.'",["The bus was late, so we missed the start of the movie.","The bus was late we, missed the start of the movie.","The bus was late, we missed the start of the movie.","The bus, was late we missed the start of the movie."],0,"Two complete thoughts can be joined with a comma plus a conjunction like 'so.' A comma alone creates a comma splice."],
+ ["mc","Grammar & Editing","Which of these is a sentence FRAGMENT?",["Because the store closed early.","The store closed early.","We left because the store closed early.","The store closed early, so we left."],0,"'Because the store closed early' is a dependent clause; it doesn't express a complete thought on its own."],
+ ["mc","Grammar & Editing","Which sentence is punctuated correctly?",["After the game ended, the fans rushed onto the field.","After the game ended the fans, rushed onto the field.","After, the game ended the fans rushed onto the field.","After the game, ended, the fans rushed onto the field."],0,"Put a comma after an introductory clause ('After the game ended')."],
+ ["mc","Grammar & Editing","Which sentence fixes the dangling modifier in 'Walking to the store, the rain soaked my jacket'?",["Walking to the store, I got my jacket soaked by the rain.","Walking to the store, the rain soaked my jacket badly.","The rain, walking to the store, soaked my jacket.","Walking to the store the rain soaked, my jacket."],0,"The person walking must come right after the modifier. The rain wasn't walking — 'I' was."],
+ ["dropdown","Grammar & Editing","Both dogs knocked over {{}} water bowls.",["their","there","they're","its"],0,"'Their' shows possession by more than one owner."],
+ ["dropdown","Grammar & Editing","The company changed {{}} hiring process last year.",["its","it's","its'","it is"],0,"'Its' (no apostrophe) is possessive. 'It's' means 'it is.'"],
+ ["mc","Grammar & Editing","Which sentence uses parallel structure?",["She likes hiking, swimming, and riding bikes.","She likes hiking, swimming, and to ride bikes.","She likes to hike, swimming, and riding bikes.","She likes hiking, to swim, and bike riding."],0,"All three items use the same -ing form."],
+ ["dropdown","Grammar & Editing","Yesterday, Andre finished his shift and {{}} home.",["drove","drives","will drive","is driving"],0,"'Yesterday' and 'finished' are past tense, so use the past tense 'drove.'"],
+ ["dropdown","Grammar & Editing","The new schedule will {{}} everyone on the night crew.",["affect","effect","effects","affection"],0,"'Affect' is usually the verb (to influence). 'Effect' is usually the noun (a result)."],
+ ["mc","Grammar & Editing","Which sentence uses capital letters correctly?",["We drove south to Austin last Tuesday.","We drove South to austin last Tuesday.","we drove south to Austin last tuesday.","We Drove south to Austin Last Tuesday."],0,"Capitalize the first word, proper nouns (Austin), and days (Tuesday). Directions like 'south' are lowercase."],
+ ["dropdown","Grammar & Editing","This phone is faster {{}} my old one.",["than","then","that","as"],0,"Use 'than' for comparisons and 'then' for time."],
+ ["mc","Grammar & Editing","Which sentence is written most clearly and concisely?",["Please return the form by Friday.","At this point in time, please return the form back by the day of Friday.","Please, at this time, return back the form on or by Friday.","The form, please, by Friday, return it."],0,"The first sentence says the same thing without extra words like 'at this point in time' or 'return back.'"],
+ ["dropdown","Grammar & Editing","The manager gave the awards to Kim and {{}}.",["me","I","myself","mine"],0,"After a preposition ('to'), use the object pronoun: 'to me.'"],
+],
+social: [
+ ["mc","Civics & Government","Which branch of the U.S. government interprets laws?",["Judicial","Legislative","Executive","Military"],0,"Courts (the judicial branch) interpret laws. Congress makes them; the President carries them out."],
+ ["mc","Civics & Government","Which is an example of checks and balances?",["The President vetoes a bill passed by Congress.","A governor appoints a state official.","A citizen votes in an election.","A state collects sales tax."],0,"A veto lets the executive branch check the legislative branch."],
+ ["mc","Civics & Government","Federalism is a system in which power is",["divided between national and state governments","held entirely by the national government","held entirely by the states","shared only between the President and Congress"],0,"Federalism splits power between the national government and the states."],
+ ["multi","Civics & Government","Select ALL the freedoms protected by the First Amendment.",["Freedom of speech","Freedom of the press","Freedom of religion","Right to bear arms","Right to a jury trial"],[0,1,2],"The First Amendment covers religion, speech, press, assembly, and petition. Bearing arms is the Second Amendment; jury trials are in the Sixth and Seventh."],
+ ["fill","Civics & Government","How many U.S. senators does each state have?",null,{num:2},"Every state has 2 senators, no matter its population."],
+ ["mc","Civics & Government","The number of seats each state has in the U.S. House of Representatives is based on",["its population","its land area","its number of counties","an equal number for every state"],0,"House seats are divided by population, which is counted in the census every 10 years."],
+ ["dropdown","Civics & Government","Congress can override a presidential veto with a {{}} vote in both the House and the Senate.",["two-thirds","simple majority","three-fourths","unanimous"],0,"A veto override needs a two-thirds vote in each chamber."],
+ ["mc","Civics & Government","The opening words 'We the People' reflect which principle?",["Popular sovereignty — power comes from the people","Separation of powers","Judicial review","States' rights"],0,"'We the People' shows that the government's authority comes from its citizens.",{passage:"ss_preamble"}],
+ ["mc","Civics & Government","In the Preamble, 'insure domestic Tranquility' most nearly means",["keep peace within the country","defend against foreign armies","build roads and bridges","protect the economy"],0,"'Domestic' means at home; 'tranquility' means peace.",{passage:"ss_preamble"}],
+ ["mc","Civics & Government","Which goal in the Preamble relates most directly to having an army and navy?",["provide for the common defence","establish Justice","promote the general Welfare","form a more perfect Union"],0,"'Common defence' means protecting the nation from attack.",{passage:"ss_preamble"}],
+ ["mc","Civics & Government","The first ten amendments to the U.S. Constitution are called the",["Bill of Rights","Articles of Confederation","Federalist Papers","Declaration of Independence"],0,"The Bill of Rights (1791) is the first ten amendments."],
+ ["mc","Civics & Government","The 19th Amendment (1920) guaranteed",["women the right to vote","18-year-olds the right to vote","an end to slavery","the right to a fair trial"],0,"The 19th Amendment prohibits denying the vote based on sex. (The 26th set the voting age at 18; the 13th ended slavery.)"],
+ ["mc","Civics & Government","The Supreme Court's power to declare a law unconstitutional, called judicial review, was established in",["Marbury v. Madison (1803)","Brown v. Board of Education (1954)","Plessy v. Ferguson (1896)","Miranda v. Arizona (1966)"],0,"Marbury v. Madison established judicial review."],
+ ["dropdown","Civics & Government","A member of the U.S. House of Representatives serves a term of {{}}.",["2 years","4 years","6 years","life"],0,"House terms are 2 years; senators serve 6; the President serves 4."],
+ ["mc","Civics & Government","Which of these is a power held by STATE governments rather than the national government?",["Issuing driver's licenses","Declaring war","Printing money","Making treaties with other countries"],0,"Licensing drivers is a state power. War, money, and treaties belong to the national government."],
+ ["mc","U.S. History","Which idea is expressed in the excerpt?",["Governments get their power from the consent of the people.","Kings rule by the will of God alone.","Only property owners have rights.","States are more important than individuals."],0,"'Deriving their just powers from the consent of the governed' means power comes from the people.",{passage:"ss_decl"}],
+ ["mc","U.S. History","The ideas of 'unalienable Rights' in the excerpt were most influenced by",["John Locke's theory of natural rights","the divine right of kings","the Magna Carta's limits on taxes","Karl Marx's ideas about class"],0,"Locke argued people have natural rights to life, liberty, and property that government must protect.",{passage:"ss_decl"}],
+ ["dropdown","U.S. History","According to the excerpt, governments are created in order to {{}}.",["secure the people's rights","collect taxes","expand territory","support the king"],0,"'That to secure these rights, Governments are instituted among Men.'",{passage:"ss_decl"}],
+ ["mc","U.S. History","A major weakness of the Articles of Confederation was that the national government",["could not collect taxes","had too strong a President","controlled all state governments","had a powerful national court system"],0,"Under the Articles, Congress couldn't tax, so it struggled to pay debts and fund an army. There was no President."],
+ ["mc","U.S. History","The Louisiana Purchase of 1803",["roughly doubled the size of the United States","ended the War of 1812","gave Texas to the United States","was bought from Spain"],0,"The U.S. bought the Louisiana Territory from France, about doubling the nation's size."],
+ ["mc","U.S. History","The Emancipation Proclamation (1863) was issued by",["Abraham Lincoln","George Washington","Ulysses S. Grant","Andrew Jackson"],0,"President Lincoln issued it during the Civil War."],
+ ["mc","U.S. History","Which amendment abolished slavery in the United States?",["13th","14th","15th","19th"],0,"The 13th Amendment (1865) abolished slavery. The 14th dealt with citizenship and equal protection; the 15th with voting by race."],
+ ["mc","U.S. History","The period right after the Civil War, when the nation worked to rebuild the South and bring states back into the Union, is called",["Reconstruction","the Progressive Era","the Gilded Age","the New Deal"],0,"Reconstruction lasted from 1865 to 1877."],
+ ["mc","U.S. History","Which factor helped cities grow quickly in the late 1800s?",["Factory jobs created by industrialization","The end of railroad building","A decline in immigration","The invention of the internet"],0,"Industrial jobs drew people, including many immigrants, into cities."],
+ ["mc","U.S. History","President Franklin D. Roosevelt's New Deal was a response to",["the Great Depression","World War I","the Civil War","the Cold War"],0,"The New Deal (1930s) created programs to fight the Great Depression."],
+ ["mc","U.S. History","The United States entered World War II after",["Japan attacked Pearl Harbor in 1941","Germany sank the Lusitania in 1915","the Soviet Union launched Sputnik","the Treaty of Versailles was signed"],0,"The attack on Pearl Harbor on December 7, 1941, led the U.S. to declare war. (The Lusitania was WWI-era.)"],
+ ["mc","U.S. History","In Brown v. Board of Education (1954), the Supreme Court ruled that",["racial segregation in public schools was unconstitutional","separate but equal facilities were legal","states could set their own voting age","the President could not be sued"],0,"Brown overturned 'separate but equal' in public education."],
+ ["mc","U.S. History","The Civil Rights Act of 1964",["banned discrimination based on race, color, religion, sex, or national origin","gave women the right to vote","ended the Vietnam War","created the Social Security system"],0,"It outlawed discrimination in public places and employment."],
+ ["mc","U.S. History","During the Cold War, the U.S. policy of trying to stop the spread of communism was called",["containment","isolationism","manifest destiny","appeasement"],0,"Containment aimed to keep communism from spreading to new countries."],
+ ["mc","U.S. History","Which list is in correct chronological order?",["Declaration of Independence → Constitution signed → Civil War begins → 19th Amendment","Constitution signed → Declaration of Independence → 19th Amendment → Civil War begins","Civil War begins → Declaration of Independence → Constitution signed → 19th Amendment","Declaration of Independence → Civil War begins → Constitution signed → 19th Amendment"],0,"1776 → 1787 → 1861 → 1920."],
+ ["mc","Economics","A drought destroys much of the orange crop. What will most likely happen to the price of orange juice?",["It will rise because supply falls.","It will fall because supply falls.","It will stay the same.","It will fall because demand rises."],0,"When supply drops and demand stays the same, prices go up."],
+ ["mc","Economics","Maria chooses to work an extra shift instead of going to a concert. The concert is her",["opportunity cost","profit","tax","interest"],0,"Opportunity cost is the next-best thing you give up when you make a choice."],
+ ["mc","Economics","Inflation is",["a general rise in prices over time","a drop in unemployment","an increase in the value of money","a tax on imported goods"],0,"With inflation, the same money buys less over time."],
+ ["mc","Economics","To slow down inflation, the Federal Reserve will most likely",["raise interest rates","lower interest rates","print more money","cut all taxes"],0,"Higher interest rates make borrowing more expensive, which slows spending and price increases."],
+ ["mc","Economics","Between which two years did the unemployment rate increase the most?",["2019 to 2020","2016 to 2017","2020 to 2021","2017 to 2018"],0,"It jumped from 3.7% to 8.1%, an increase of 4.4 points. All the other changes were decreases.",{passage:"ss_unemp"}],
+ ["fill","Economics","By how many percentage points did the unemployment rate fall from 2020 to 2021?",null,{num:2.7,tol:0.01},"8.1 − 5.4 = 2.7 percentage points.",{passage:"ss_unemp"}],
+ ["fill","Economics","What percent of Millbrook's total budget goes to public safety?",null,{num:40},"$4,000,000 ÷ $10,000,000 = 0.40 = 40%.",{passage:"ss_budget"}],
+ ["mc","Economics","If Millbrook cut the parks budget in half and moved that money to roads, how much would roads receive?",["$3,000,000","$3,500,000","$2,000,000","$2,750,000"],0,"Half of $1,000,000 is $500,000. $2,500,000 + $500,000 = $3,000,000.",{passage:"ss_budget"}],
+ ["mc","Economics","A tariff is",["a tax on imported goods","a loan from a bank","a government payment to farmers","a limit on wages"],0,"Tariffs tax imports, which makes foreign goods more expensive."],
+ ["mc","Economics","Gross Domestic Product (GDP) measures",["the total value of goods and services produced in a country in a year","the amount of money the government owes","the number of people with jobs","the price of a basket of groceries"],0,"GDP is the standard measure of the size of an economy."],
+ ["mc","Geography","Lines that measure distance north or south of the equator are called",["lines of latitude","lines of longitude","time zones","contour lines"],0,"Latitude runs east–west and measures north–south. Longitude measures east–west from the Prime Meridian."],
+ ["fill","Geography","A county has 50,000 people living in 250 square miles. What is its population density in people per square mile?",null,{num:200},"Density = people ÷ area = 50,000 ÷ 250 = 200."],
+ ["mc","Geography","Coastal cities often have milder temperatures than inland cities at the same latitude because",["large bodies of water heat and cool slowly","the ocean produces its own heat","coastal cities are closer to the sun","mountains always surround coastal cities"],0,"Water warms and cools more slowly than land, so it moderates nearby temperatures."],
+ ["mc","Geography","Which is a PULL factor that draws people to move to a new place?",["Better job opportunities","War in their home country","A drought at home","High crime in their hometown"],0,"Pull factors attract people to a place; push factors drive them away."],
+ ["mc","Geography","The continental United States is located in which hemispheres?",["Northern and Western","Northern and Eastern","Southern and Western","Southern and Eastern"],0,"It lies north of the equator and west of the Prime Meridian."],
+],
+science: [
+ ["mc","Life Science","In which part of a plant cell does photosynthesis take place?",["Chloroplast","Mitochondrion","Nucleus","Cell wall"],0,"Chloroplasts contain chlorophyll and carry out photosynthesis."],
+ ["mc","Life Science","Which organelle releases energy from food through cellular respiration?",["Mitochondrion","Chloroplast","Ribosome","Vacuole"],0,"Mitochondria break down glucose to release usable energy (ATP)."],
+ ["multi","Life Science","Select ALL the products of photosynthesis.",["Glucose (sugar)","Oxygen","Carbon dioxide","Water","Nitrogen"],[0,1],"6CO₂ + 6H₂O + light → C₆H₁₂O₆ + 6O₂. Carbon dioxide and water are the reactants."],
+ ["fill","Life Science","In pea plants, purple flowers (P) are dominant over white (p). Two Pp plants are crossed. What percent of the offspring are expected to have white flowers?",null,{num:25},"The Punnett square gives PP, Pp, Pp, pp. Only pp (1 of 4) is white: 25%."],
+ ["mc","Life Science","Brown fur (B) is dominant over white fur (b). A Bb rabbit mates with a bb rabbit. What fraction of offspring are expected to have brown fur?",["1/2","1/4","3/4","All of them"],0,"Bb × bb gives Bb, Bb, bb, bb. Half are Bb (brown).",{noShuffle:true}],
+ ["mc","Life Science","In the food chain grass → rabbit → fox, which organism gets the LEAST energy that originally came from the sun?",["Fox","Rabbit","Grass","They all get the same"],0,"Only about 10% of energy passes to each higher level, so the top consumer gets the least."],
+ ["mc","Life Science","In the food chain grass → rabbit → fox, if all the foxes were removed, the rabbit population would most likely",["increase at first","decrease right away","stay exactly the same","disappear"],0,"Without predators, rabbits would increase (at least until food runs short)."],
+ ["mc","Life Science","Organisms that make their own food from sunlight are called",["producers","consumers","decomposers","predators"],0,"Producers (like plants) capture energy from sunlight."],
+ ["mc","Life Science","In a polluted area where tree bark became dark with soot, dark-colored moths became more common over many generations. This is an example of",["natural selection","a learned behavior","a chemical reaction","asexual reproduction"],0,"Dark moths were harder for birds to see, survived more, and passed on their genes."],
+ ["mc","Life Science","Sweating on a hot day helps the body maintain",["homeostasis","photosynthesis","mitosis","evolution"],0,"Homeostasis means keeping internal conditions (like temperature) stable."],
+ ["mc","Life Science","Genes are sections of DNA that mainly provide instructions for making",["proteins","minerals","sugars","water"],0,"Genes code for proteins, which build and run the body."],
+ ["mc","Life Science","How does a vaccine protect the body?",["It trains the immune system to recognize a germ and make antibodies.","It kills all bacteria in the body.","It replaces white blood cells.","It acts like an antibiotic against viruses."],0,"Vaccines expose the immune system to a harmless form or piece of a germ so it can respond faster later."],
+ ["mc","Life Science","Mitosis produces",["two cells identical to the original","four cells with half the chromosomes","one larger cell","sperm and egg cells"],0,"Mitosis makes two identical body cells. Meiosis makes sex cells with half the chromosomes."],
+ ["mc","Experiments & Data","What is the independent variable in this experiment?",["The amount of fertilizer","The height of the plants","The type of soil","The amount of water"],0,"The independent variable is the one the scientist changes on purpose — fertilizer.",{passage:"sci_plant"}],
+ ["mc","Experiments & Data","Which group is the control group?",["Group A","Group B","Group C","Group D"],0,"Group A got no fertilizer, so it is the baseline for comparison.",{passage:"sci_plant",noShuffle:true}],
+ ["mc","Experiments & Data","Which conclusion is best supported by the data?",["Fertilizer helped up to a point, but too much reduced growth.","More fertilizer always makes plants taller.","Fertilizer has no effect on plant height.","Plants grow best with no fertilizer."],0,"Height rose from 10 to 18 cm up to 10 g, then dropped to 12 cm at 20 g.",{passage:"sci_plant"}],
+ ["mc","Experiments & Data","What is the dependent variable in this experiment?",["Average plant height","Amount of fertilizer","Amount of light","Number of weeks"],0,"The dependent variable is what is measured as a result — plant height.",{passage:"sci_plant"}],
+ ["mc","Experiments & Data","Around which year did the deer population stop growing quickly and level off?",["Year 15","Year 5","Year 0","Year 10"],0,"From year 15 to 25 the count stays around 520–540, showing it reached carrying capacity.",{passage:"sci_deer"}],
+ ["mc","Experiments & Data","Which term best describes the population size the island levels off at?",["Carrying capacity","Extinction","Mutation","Biodiversity"],0,"Carrying capacity is the largest population an environment can support with its resources.",{passage:"sci_deer"}],
+ ["fill","Physical Science","A runner travels 150 meters in 30 seconds. What is her average speed in meters per second?",null,{num:5},"Speed = distance ÷ time = 150 ÷ 30 = 5 m/s."],
+ ["mc","Physical Science","A block has a mass of 40 g and a volume of 8 cm³. Water has a density of 1 g/cm³. What is the block's density, and will it float?",["5 g/cm³; it will sink","5 g/cm³; it will float","0.2 g/cm³; it will float","320 g/cm³; it will sink"],0,"Density = mass ÷ volume = 40 ÷ 8 = 5 g/cm³. That's greater than water, so it sinks."],
+ ["fill","Physical Science","Using F = ma, what force (in newtons) is needed to accelerate a 10 kg cart at 3 m/s²?",null,{num:30},"F = 10 × 3 = 30 N."],
+ ["mc","Physical Science","A rocket pushes hot gas downward and the rocket moves upward. This is an example of",["Newton's third law (action–reaction)","Newton's first law (inertia)","the law of conservation of mass","gravity only"],0,"For every action there is an equal and opposite reaction."],
+ ["mc","Physical Science","A ball is thrown straight up. At its highest point, the ball has its greatest",["gravitational potential energy","kinetic energy","speed","mass"],0,"At the top it is momentarily stopped (least kinetic energy) and highest up (most potential energy)."],
+ ["fill","Physical Science","In a sealed container, 12 g of one substance reacts completely with 20 g of another. What is the total mass, in grams, of the products?",null,{num:32},"Mass is conserved: 12 + 20 = 32 g."],
+ ["mc","Physical Science","Which is a CHEMICAL change?",["Iron rusting","Ice melting","Sugar dissolving in water","Paper being cut"],0,"Rusting forms a new substance (iron oxide). The others change form but not the substance."],
+ ["mc","Physical Science","A liquid has a pH of 2. It is",["strongly acidic","neutral","weakly basic","strongly basic"],0,"pH below 7 is acidic; 7 is neutral; above 7 is basic. 2 is strongly acidic."],
+ ["mc","Physical Science","A metal spoon in a pot of hot soup becomes hot at the handle. This heat transfer is mainly",["conduction","convection","radiation","evaporation"],0,"Conduction is heat moving through direct contact within a solid."],
+ ["mc","Physical Science","If two waves travel at the same speed, the wave with the higher frequency has a",["shorter wavelength","longer wavelength","lower speed","the same wavelength"],0,"Speed = frequency × wavelength. At the same speed, higher frequency means shorter wavelength."],
+ ["dropdown","Physical Science","Balance the equation: 2H₂ + O₂ → {{}}H₂O",["2","1","3","4"],0,"Left side: 4 H and 2 O. 2H₂O also has 4 H and 2 O.",{noShuffle:true}],
+ ["fill","Physical Science","How much work, in joules, is done pushing a box with a force of 50 N for 4 meters?",null,{num:200},"Work = force × distance = 50 × 4 = 200 J."],
+ ["mc","Physical Science","Three bulbs are wired in a SERIES circuit. If one bulb burns out, the other bulbs will",["go out","get brighter","stay the same","flicker but stay on"],0,"A series circuit has only one path; a break stops current to every bulb."],
+ ["fill","Physical Science","A radioactive sample has a half-life of 5 years. If you start with 80 g, how many grams remain after 15 years?",null,{num:10},"15 years = 3 half-lives: 80 → 40 → 20 → 10 g."],
+ ["mc","Earth & Space","What causes Earth's seasons?",["The tilt of Earth's axis","Earth's distance from the sun changing","The moon's gravity","Changes in the sun's brightness"],0,"The tilt changes how directly sunlight hits each hemisphere during the year."],
+ ["mc","Earth & Space","Most earthquakes happen",["along boundaries between tectonic plates","in the middle of plates only","only in the ocean","only near the equator"],0,"Plates grinding, colliding, or pulling apart at boundaries release energy as earthquakes."],
+ ["mc","Earth & Space","Sedimentary rock forms when",["layers of sediment are pressed and cemented together","magma cools and hardens","rock is changed by heat and pressure","lava erupts from a volcano"],0,"Cooling magma forms igneous rock; heat and pressure form metamorphic rock."],
+ ["mc","Earth & Space","What is the main source of energy that drives the water cycle?",["The sun","The moon","Earth's core","Wind"],0,"The sun's heat evaporates water, starting the cycle."],
+ ["mc","Earth & Space","Which statement describes CLIMATE rather than weather?",["Wichita Falls has hot summers most years.","It is raining in Wichita Falls right now.","A cold front will arrive tomorrow.","It was windy this afternoon."],0,"Climate is the long-term pattern; weather is short-term conditions."],
+ ["mc","Earth & Space","Greenhouse gases such as carbon dioxide warm Earth by",["trapping heat in the atmosphere","blocking all sunlight","creating ozone holes","cooling the oceans"],0,"They absorb and re-emit heat that Earth radiates, keeping it in the atmosphere."],
+ ["multi","Earth & Space","Select ALL the renewable energy sources.",["Wind","Solar","Coal","Natural gas","Oil"],[0,1],"Wind and solar are naturally replenished. Coal, natural gas, and oil are fossil fuels."],
+ ["mc","Earth & Space","Day and night are caused by",["Earth rotating on its axis","Earth orbiting the sun","the moon blocking the sun","the tilt of Earth's axis"],0,"One full rotation takes about 24 hours."],
+ ["mc","Earth & Space","According to the data, how does air temperature change as altitude increases?",["It drops about 6.5°C for every 1 km.","It rises about 6.5°C for every 1 km.","It stays the same.","It drops 20°C for every 1 km."],0,"20 → 13.5 → 7 → 0.5: a drop of 6.5°C each km.",{passage:"sci_alt"}],
+ ["fill","Earth & Space","If the pattern continues, what would the temperature be at 4 km, in °C?",null,{num:-6,tol:0.01},"0.5 − 6.5 = −6°C.",{passage:"sci_alt"}],
+ ["mc","Earth & Space","Hurricanes gain most of their energy from",["warm ocean water","cold polar air","mountain ranges","dry desert land"],0,"Warm water evaporates and releases heat that powers the storm; hurricanes weaken over land."],
+ ["mc","Earth & Space","A canyon slowly formed as a river carried away rock over millions of years. This process is",["erosion","deposition","volcanism","condensation"],0,"Erosion is the wearing away and carrying off of rock and soil."],
+],
+};
+
+</script>
+<script>
+"use strict";
+// ---------- data ----------
+const SUBJECTS = {
+ math:   {name:"Math", full:"Mathematical Reasoning", ico:"📐", color:"var(--math)", realMin:115, fullQ:46, fullMin:115, calc:true, formulas:true,
+          note:"115 minutes on the real test. Part 1 has no calculator; Part 2 allows the on-screen TI-30XS. A formula sheet is provided."},
+ rla:    {name:"Language Arts", full:"Reasoning Through Language Arts", ico:"📖", color:"var(--rla)", realMin:150, fullQ:45, fullMin:95, calc:false,
+          note:"150 minutes on the real test, including a 10-minute break and a 45-minute essay. This app covers the reading and editing questions (not the essay), so the full-length mode uses 95 minutes."},
+ social: {name:"Social Studies", full:"Social Studies", ico:"🏛️", color:"var(--social)", realMin:70, fullQ:35, fullMin:70, calc:true,
+          note:"70 minutes on the real test, no break. Calculator allowed."},
+ science:{name:"Science", full:"Science", ico:"🧪", color:"var(--science)", realMin:90, fullQ:40, fullMin:90, calc:true,
+          note:"90 minutes on the real test, no break. Calculator allowed."},
+};
+const QUESTIONS = [];
+for (const s in RAW) RAW[s].forEach((r,i)=>{ const [type,topic,q,choices,answer,exp,extra]=r;
+  QUESTIONS.push(Object.assign({id:s+"-"+(i+1),subject:s,type,topic,q,choices,answer,exp},extra||{})); });
+const QMAP = Object.fromEntries(QUESTIONS.map(q=>[q.id,q]));
+const bySubject = s => QUESTIONS.filter(q=>q.subject===s);
+
+// ---------- storage ----------
+const KEY="gedprep.tx.v1";
+let store = load();
+function load(){ try{ return Object.assign({history:[],missed:{},stats:{},theme:null}, JSON.parse(localStorage.getItem(KEY)||"{}")); }catch(e){ return {history:[],missed:{},stats:{},theme:null}; } }
+function save(){ try{ localStorage.setItem(KEY, JSON.stringify(store)); }catch(e){} }
+
+// ---------- utils ----------
+const $ = s=>document.querySelector(s);
+const esc = s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+function shuffle(a){ a=a.slice(); for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];} return a; }
+const LETTERS="ABCDEFGH";
+function fmtTime(s){ s=Math.max(0,Math.round(s)); const m=Math.floor(s/60), r=s%60; return m+":"+String(r).padStart(2,"0"); }
+function toast(t){ const d=document.createElement("div"); d.className="toast"; d.textContent=t; document.body.appendChild(d); setTimeout(()=>d.remove(),1800); }
+
+// Estimated GED-style score. Piecewise mapping of percent correct onto 100–200.
+// This is an ESTIMATE only; the real GED uses its own scaling.
+function estScore(pct){ const pts=[[0,100],[0.6,145],[0.8,165],[0.9,175],[1,200]];
+  for(let i=1;i<pts.length;i++){ if(pct<=pts[i][0]){ const [x0,y0]=pts[i-1],[x1,y1]=pts[i]; return Math.round(y0+(y1-y0)*(pct-x0)/(x1-x0)); } } return 200; }
+function level(sc){ return sc>=175?"College Ready + Credit":sc>=165?"College Ready":sc>=145?"Passing":"Below passing"; }
+
+// numeric parsing for fill-in answers: handles $, commas, %, unicode minus, fractions
+function parseNum(str){ if(str==null) return NaN; let s=String(str).trim().replace(/[−–]/g,"-").replace(/[$,%\s°]/g,"").replace(/[a-z²³]+$/i,"");
+  if(/^-?\d+(\.\d+)?\/-?\d+(\.\d+)?$/.test(s)){ const [a,b]=s.split("/").map(Number); return b? a/b : NaN; }
+  if(!/^-?(\d+\.?\d*|\.\d+)$/.test(s)) return NaN; return Number(s); }
+function isCorrect(q, ans){
+  if(ans==null || ans==="" ) return false;
+  if(q.type==="mc"||q.type==="dropdown") return ans===q.answer;
+  if(q.type==="multi"){ if(!Array.isArray(ans)) return false; const a=[...ans].sort(), b=[...q.answer].sort(); return a.length===b.length && a.every((v,i)=>v===b[i]); }
+  if(q.type==="fill"){ if(q.answer.num!==undefined){ const n=parseNum(ans); return !isNaN(n) && Math.abs(n-q.answer.num)<=(q.answer.tol||1e-9); }
+    return q.answer.text.some(t=>t.toLowerCase()===String(ans).trim().toLowerCase()); }
+  return false;
+}
+function answerText(q, ans){
+  if(ans==null||ans===""||(Array.isArray(ans)&&!ans.length)) return "(no answer)";
+  if(q.type==="fill") return String(ans);
+  if(q.type==="multi") return ans.map(i=>q.choices[i]).join("; ");
+  return q.choices[ans];
+}
+function correctText(q){ if(q.type==="fill") return q.answer.num!==undefined? String(q.answer.num) : q.answer.text[0];
+  if(q.type==="multi") return q.answer.map(i=>q.choices[i]).join("; "); return q.choices[q.answer]; }
+
+// ---------- theme ----------
+function applyTheme(){ const t=store.theme || (matchMedia("(prefers-color-scheme: light)").matches?"light":"dark");
+  document.documentElement.classList.toggle("light", t==="light"); $("#themeBtn").textContent = t==="light"?"🌙":"☀️";
+  document.querySelector('meta[name=theme-color]').content = t==="light"?"#f4f5fb":"#0f1222"; }
+function toggleTheme(){ const light=document.documentElement.classList.contains("light"); store.theme = light?"dark":"light"; save(); applyTheme(); }
+
+// ---------- router ----------
+let session=null, timerId=null;
+function setNav(html){ const n=$("#nav"); if(!html){ n.hidden=true; $("#navInner").innerHTML=""; } else { n.hidden=false; $("#navInner").innerHTML=html; } }
+function go(view, arg){
+  if(session && session.active && view!=="quiz"){ if(!confirm("Leave this test? Your progress on it will be lost.")) return; endTimer(); session=null; }
+  closeModal(); window.scrollTo(0,0);
+  ({home:renderHome, subject:renderSubject, quiz:renderQuiz, results:renderResults, info:renderInfo, history:renderHistory})[view](arg);
+}
+
+// ---------- home ----------
+function subjStats(s){ const h=store.history.filter(x=>x.subject===s); const best=h.reduce((m,x)=>Math.max(m,x.score),0);
+  const qs=bySubject(s); const seen=qs.filter(q=>store.stats[q.id]).length; return {best, attempts:h.length, last:h[h.length-1], seen, total:qs.length}; }
+function renderHome(){
+  setNav("");
+  const totalMissed=Object.keys(store.missed).length;
+  const ready=Object.keys(SUBJECTS).filter(s=>subjStats(s).best>=145).length;
+  $("#view").innerHTML=`
+  <section class="hero">
+   <h1>Let's get you that GED. 🎓</h1>
+   <p class="lead">Practice all 4 subjects of the GED® test. Pass each one with a <b>145</b>.</p>
+   <div class="stats"><span class="pill">✅ ${ready}/4 at passing level</span><span class="pill">🧠 ${QUESTIONS.length} practice questions</span><span class="pill">📝 ${store.history.length} tests taken</span></div>
+  </section>
+  <div class="grid">${Object.entries(SUBJECTS).map(([k,s])=>{ const st=subjStats(k); return `
+   <button class="subj" style="--c:${s.color}" onclick="go('subject','${k}')" data-subject="${k}">
+    <div class="ico">${s.ico}</div><b class="t">${s.name}</b>
+    <div class="sub">${st.best?`Best: <b>${st.best}</b>`:"Not started"}<br>${st.seen}/${st.total} questions seen</div>
+    <div class="bar"><i style="width:${st.best?Math.max(4,(st.best-100)):0}%"></i></div>
+   </button>`;}).join("")}</div>
+  <button class="btn" onclick="startReviewAll()" ${totalMissed?"":"disabled"}>🔁 Review missed questions <span class="muted">(${totalMissed})</span></button>
+  <div class="row"><button class="btn" onclick="go('history')">📊 History</button><button class="btn" onclick="go('info')">🤠 Texas GED info</button></div>
+  <p class="footer">Original practice questions — not official GED® test items. Scores are estimates.<br>GED® is a registered trademark of the American Council on Education. Works offline. Progress is saved on this device.</p>`;
+}
+
+// ---------- subject ----------
+function renderSubject(s){
+  setNav("");
+  const S=SUBJECTS[s], st=subjStats(s), qs=bySubject(s);
+  const topics=[...new Set(qs.map(q=>q.topic))];
+  const missed=qs.filter(q=>store.missed[q.id]).length;
+  const quickMin=Math.round(S.fullMin*15/S.fullQ);
+  const fullQ=Math.min(S.fullQ, qs.length);
+  $("#view").innerHTML=`
+  <button class="linkbtn" onclick="go('home')">← All subjects</button>
+  <h1 style="margin-top:4px">${S.ico} ${S.full}</h1>
+  <p class="lead">${S.note}</p>
+  <div class="stats" style="margin-bottom:8px"><span class="pill">🏆 Best: ${st.best||"—"}</span><span class="pill">📝 ${st.attempts} tests</span><span class="pill">👀 ${st.seen}/${st.total} seen</span></div>
+  <h2>Practice</h2>
+  <button class="btn primary modebtn" onclick="startSession('${s}','practice')" id="practiceBtn"><span>🎯 Practice — 10 questions</span><span class="desc">No timer. Instant feedback and explanations.</span></button>
+  <div class="card"><b>Practice one topic</b><div class="chips">${topics.map(t=>`<button class="chip" onclick="startSession('${s}','practice',{topic:'${esc(t)}'})">${esc(t)} <span class="muted">(${qs.filter(q=>q.topic===t).length})</span></button>`).join("")}</div></div>
+  <h2>Timed test</h2>
+  <button class="btn modebtn" onclick="startSession('${s}','quick')" id="quickBtn"><span>⚡ Quick test — 15 questions · ${quickMin} min</span><span class="desc">Same pace as the real test. Results at the end.</span></button>
+  <button class="btn modebtn" onclick="startSession('${s}','full')" id="fullBtn"><span>⏱️ Full-length — ${fullQ} questions · ${S.fullMin} min</span><span class="desc">Simulates test day. Questions vary; real tests may have more or fewer.</span></button>
+  <button class="btn modebtn" onclick="startSession('${s}','review')" ${missed?"":"disabled"}><span>🔁 Review missed — ${missed}</span><span class="desc">Questions you got wrong. Get one right and it leaves this list.</span></button>
+  ${S.formulas?`<button class="btn ghost" onclick="openFormulas()">📄 View formula sheet</button>`:""}
+  ${S.calc?`<button class="btn ghost" onclick="openCalc()">🧮 Open calculator</button>`:""}`;
+}
+
+// ---------- sessions ----------
+function buildQ(q){ const n=q.choices?q.choices.length:0; return {id:q.id, order: q.choices? (q.noShuffle?[...Array(n).keys()]:shuffle([...Array(n).keys()])) : null}; }
+function startSession(s, mode, opt={}){
+  let pool = s==="ALL"? QUESTIONS.slice() : bySubject(s);
+  if(opt.topic) pool=pool.filter(q=>q.topic===opt.topic);
+  if(mode==="review") pool=pool.filter(q=>store.missed[q.id]);
+  pool=shuffle(pool);
+  // keep passage questions together a bit: sort by passage key after shuffle selection
+  const S=SUBJECTS[s];
+  let n = mode==="practice"? (opt.topic? pool.length : 10) : mode==="quick"? 15 : mode==="full"? Math.min(S.fullQ,pool.length) : pool.length;
+  let picked=pool.slice(0,n);
+  const pkeys=[...new Set(picked.map(q=>q.passage||q.id))];
+  picked.sort((a,b)=>pkeys.indexOf(a.passage||a.id)-pkeys.indexOf(b.passage||b.id));
+  const timed = mode==="quick"||mode==="full";
+  session={ subject:s, mode, topic:opt.topic||null, timed, active:true, i:0, qs:picked.map(buildQ), answers:{}, checked:{}, flags:{},
+    timeLimit: timed? (mode==="full"? S.fullMin*60 : Math.round(S.fullMin*15/S.fullQ)*60) : 0, start:Date.now() };
+  if(timed) startTimer();
+  go("quiz");
+}
+function startReviewAll(){ startSession("ALL","review"); }
+function startTimer(){ endTimer(); timerId=setInterval(()=>{ const t=$("#timer"); const left=session.timeLimit-(Date.now()-session.start)/1000;
+  if(t){ t.textContent="⏱ "+fmtTime(left); t.classList.toggle("low", left<120); }
+  if(left<=0){ toast("Time's up!"); finish(true); } },500); }
+function endTimer(){ if(timerId) clearInterval(timerId); timerId=null; }
+
+// ---------- quiz ----------
+function curQ(){ return QMAP[session.qs[session.i].id]; }
+function renderQuiz(){
+  const s=session, q=curQ(), meta=s.qs[s.i], N=s.qs.length, S=SUBJECTS[q.subject];
+  const ans=s.answers[q.id]; const checked=!s.timed && s.checked[q.id];
+  const P=q.passage? PASSAGES[q.passage]:null;
+  let body="";
+  if(q.type==="mc"||q.type==="multi"){
+    body = (q.type==="multi"?`<p class="hint">Select all that apply.</p>`:"") + `<div class="${q.type}">`+ meta.order.map((ci,k)=>{
+      const sel = q.type==="multi"? (ans||[]).includes(ci) : ans===ci;
+      let cls="choice"+(sel?" sel":"");
+      if(checked){ const right = q.type==="multi"? q.answer.includes(ci) : q.answer===ci; if(right) cls="choice right"; else if(sel) cls="choice wrong"; }
+      return `<button class="${cls}" data-ci="${ci}" onclick="pick(${ci})" ${checked?"disabled":""}><span class="key">${LETTERS[k]}</span><span>${esc(q.choices[ci])}</span></button>`; }).join("")+`</div>`;
+  } else if(q.type==="dropdown"){
+    const [a,b]=q.q.split("{{}}");
+    const sel=`<select class="dd" id="dd" onchange="pickDD(this.value)" ${checked?"disabled":""}><option value="">Select ▾</option>${meta.order.map(ci=>`<option value="${ci}" ${ans===ci?"selected":""}>${esc(q.choices[ci])}</option>`).join("")}</select>`;
+    body=`<p class="hint">Choose the answer from the drop-down menu.</p><div class="ddline">${esc(a)}${sel}${esc(b||"")}</div>`;
+  } else if(q.type==="fill"){
+    body=`<p class="hint">Type your answer. Numbers only (fractions like 3/4 are OK).</p><input class="fill" id="fill" inputmode="decimal" autocomplete="off" value="${esc(ans||"")}" oninput="session.answers['${q.id}']=this.value" onkeydown="if(event.key==='Enter'){event.preventDefault();primaryAction()}" ${checked?"disabled":""} placeholder="Your answer">`;
+  }
+  let fb="";
+  if(checked){ const ok=isCorrect(q,ans); fb=`<div class="feedback ${ok?"ok":"no"}"><b>${ok?"✅ Correct!":"❌ Not quite."}</b>${ok?"":`Correct answer: <b>${esc(correctText(q))}</b><br>`}${esc(q.exp)}</div>`; }
+  const qtext = q.type==="dropdown"? "Complete the sentence." : esc(q.q);
+  const passageHTML = P? `<details class="pwrap" open><summary>📄 ${esc(P.title)} (tap to hide/show)</summary><div class="passage">${P.html}</div></details>`:"";
+  const tools = `<div class="tools">${S.calc?`<button onclick="openCalc()">🧮 Calculator</button>`:""}${S.formulas?`<button onclick="openFormulas()">📄 Formulas</button>`:""}${s.timed?`<button class="${s.flags[q.id]?"on":""}" onclick="toggleFlag()">🚩 ${s.flags[q.id]?"Flagged":"Flag"}</button><button onclick="openGrid()">🔢 All questions</button>`:""}</div>`;
+  const left = s.timed? s.timeLimit-(Date.now()-s.start)/1000 : 0;
+  $("#view").innerHTML=`
+   <div class="qhead"><button class="linkbtn" onclick="go('${s.subject==="ALL"?"home":"subject"}','${s.subject}')">✕ Quit</button><span class="count">${s.i+1} / ${N}</span>
+    ${s.timed?`<span class="timer ${left<120?"low":""}" id="timer">⏱ ${fmtTime(left)}</span>`:`<span class="timer">${s.mode==="review"?"🔁 Review":"🎯 Practice"}</span>`}</div>
+   <div class="progress"><i style="width:${(s.i+1)/N*100}%"></i></div>
+   ${tools}
+   ${passageHTML}
+   <div class="topic">${esc(S.name)} · ${esc(q.topic)}</div>
+   <div class="qtext" id="qtext">${qtext}</div>
+   <div id="answerArea">${body}</div>
+   <div id="fb">${fb}</div>`;
+  // nav
+  if(s.timed){
+    setNav(`<button class="btn small" onclick="move(-1)" ${s.i===0?"disabled":""} aria-label="Previous">◀</button>
+      ${s.i===N-1?`<button class="btn primary" id="primary" onclick="confirmSubmit()">Submit test</button>`:`<button class="btn primary" id="primary" onclick="move(1)">Next ▶</button>`}`);
+  } else {
+    const last=s.i===N-1;
+    setNav(checked? `<button class="btn primary" id="primary" onclick="${last?"finish()":"move(1)"}">${last?"See results 🎉":"Next ▶"}</button>`
+                  : `<button class="btn ghost small" onclick="skipQ()" aria-label="Skip">Skip</button><button class="btn primary" id="primary" onclick="check()">Check answer</button>`);
+  }
+}
+function pick(ci){ const s=session,q=curQ(); if(!s.timed&&s.checked[q.id]) return;
+  if(q.type==="multi"){ const a=new Set(s.answers[q.id]||[]); a.has(ci)?a.delete(ci):a.add(ci); s.answers[q.id]=[...a]; } else s.answers[q.id]=ci;
+  renderQuiz(); }
+function pickDD(v){ session.answers[curQ().id] = v===""? undefined : Number(v); }
+function move(d){ const s=session; s.i=Math.max(0,Math.min(s.qs.length-1,s.i+d)); window.scrollTo(0,0); renderQuiz(); }
+function skipQ(){ const s=session; if(s.i===s.qs.length-1){ finish(); } else move(1); }
+function primaryAction(){ const b=$("#primary"); if(b) b.click(); }
+function check(){ const s=session,q=curQ(); const a=s.answers[q.id];
+  if(a==null||a===""||(Array.isArray(a)&&!a.length)){ toast("Pick or type an answer first"); return; }
+  s.checked[q.id]=true; record(q, isCorrect(q,a)); renderQuiz(); }
+function record(q, ok){ const st=store.stats[q.id]||{seen:0,correct:0}; st.seen++; if(ok) st.correct++; store.stats[q.id]=st;
+  if(ok) delete store.missed[q.id]; else store.missed[q.id]=Date.now(); save(); }
+function toggleFlag(){ const id=curQ().id; session.flags[id]=!session.flags[id]; renderQuiz(); }
+function confirmSubmit(){ const s=session; const un=s.qs.filter(m=>{const a=s.answers[m.id]; return a==null||a===""||(Array.isArray(a)&&!a.length);}).length;
+  if(un && !confirm(`You have ${un} unanswered question${un>1?"s":""}. Submit anyway?`)) return; finish(); }
+function openGrid(){ const s=session; openModal(`<div class="shead"><h3>All questions</h3><button class="iconbtn" onclick="closeModal()">✕</button></div>
+  <p class="muted" style="margin-top:0">Purple = answered, orange outline = flagged.</p>
+  <div class="qgrid">${s.qs.map((m,k)=>{const a=s.answers[m.id]; const done=!(a==null||a===""||(Array.isArray(a)&&!a.length));
+   return `<button class="${done?"ans":""} ${s.flags[m.id]?"flag":""} ${k===s.i?"cur":""}" onclick="session.i=${k};closeModal();renderQuiz()">${k+1}</button>`;}).join("")}</div>
+  <button class="btn primary" onclick="closeModal();confirmSubmit()">Submit test</button>`); }
+
+function finish(timeUp){
+  const s=session; if(!s) return; endTimer();
+  const items=s.qs.map(m=>{ const q=QMAP[m.id]; const a=s.answers[m.id]; const ok=isCorrect(q,a); return {id:m.id, ans:a, ok, counted: s.timed || s.checked[m.id] || true}; });
+  if(s.timed) items.forEach(it=>record(QMAP[it.id], it.ok));
+  else items.forEach(it=>{ if(!s.checked[it.id]) record(QMAP[it.id], false); }); // skipped practice questions count as missed
+  const correct=items.filter(x=>x.ok).length, total=items.length, pct=total?correct/total:0;
+  const topics={}; items.forEach(it=>{ const t=QMAP[it.id].topic; topics[t]=topics[t]||{c:0,n:0}; topics[t].n++; if(it.ok) topics[t].c++; });
+  const rec={ date:Date.now(), subject:s.subject, mode:s.mode, topic:s.topic, correct, total, pct, score:estScore(pct), topics,
+    secs: Math.round((Date.now()-s.start)/1000), timeUp:!!timeUp, items: items.map(({id,ans,ok})=>({id,ans,ok})) };
+  if(s.subject!=="ALL"){ store.history.push(rec); if(store.history.length>200) store.history.shift(); save(); }
+  session=null;
+  go("results", rec);
+}
+
+// ---------- results ----------
+function renderResults(rec){
+  setNav(`<button class="btn" onclick="go('home')">🏠 Home</button>${rec.subject!=="ALL"?`<button class="btn primary" onclick="go('subject','${rec.subject}')">Practice again</button>`:""}`);
+  const S=SUBJECTS[rec.subject]||{name:"All subjects",ico:"🔁"};
+  const pass=rec.score>=145;
+  const weak=Object.entries(rec.topics).filter(([t,v])=>v.c/v.n<0.6);
+  const missedNow=rec.items.filter(i=>!i.ok).length;
+  $("#view").innerHTML=`
+  <div class="card score" id="scorecard">
+   <div class="topic">${S.ico} ${esc(S.name)} · ${rec.mode==="quick"?"Quick test":rec.mode==="full"?"Full-length test":rec.mode==="review"?"Review":"Practice"}${rec.topic?" · "+esc(rec.topic):""}</div>
+   <div class="ring" style="--p:${(rec.score-100)};--rc:${pass?"var(--good)":"var(--bad)"};margin-top:14px"><div><span class="small">EST. SCORE</span><span class="big" id="estScore">${rec.score}</span><span class="small">of 200</span></div></div>
+   <div class="badge ${rec.score>=165?"cr":pass?"pass":"fail"}">${pass?"✅ ":"📚 "}${level(rec.score)}</div>
+   <p style="margin:12px 0 0"><b>${rec.correct} of ${rec.total}</b> correct (${Math.round(rec.pct*100)}%)${rec.secs?` · ${fmtTime(rec.secs)} used`:""}${rec.timeUp?" · ⏰ time ran out":""}</p>
+   <p class="muted" style="font-size:13px;margin:8px 0 0">Estimate only — pass line is 145. The real GED® uses its own scoring, and this is a short practice set.</p>
+  </div>
+  <div class="card"><h3 style="margin-top:0">Results by topic</h3>
+   ${Object.entries(rec.topics).map(([t,v])=>{const p=Math.round(v.c/v.n*100); const w=v.c/v.n<0.6; return `<div class="trow ${w?"weak":""}"><div class="lbl"><span>${esc(t)}${w?'<span class="weaktag">FOCUS</span>':""}</span><span>${v.c}/${v.n} · ${p}%</span></div><div class="bar"><i style="width:${Math.max(3,p)}%;background:${w?"var(--bad)":p>=80?"var(--good)":"var(--warn)"}"></i></div></div>`;}).join("")}
+   ${weak.length?`<p class="muted" style="font-size:14px">Weak areas: <b>${weak.map(w=>esc(w[0])).join(", ")}</b>. Try a topic practice on ${weak.length>1?"these":"this"}.</p>`:`<p class="muted" style="font-size:14px">No weak areas this time — nice work! 💪</p>`}
+  </div>
+  ${missedNow?`<button class="btn primary" onclick="startSession('${rec.subject}','review')">🔁 Review missed questions</button>`:""}
+  <h2>Answer review</h2>
+  ${rec.items.map((it,k)=>{const q=QMAP[it.id]; const P=q.passage?PASSAGES[q.passage]:null; return `<details class="rev ${it.ok?"ok":"no"}"><summary>${it.ok?"✅":"❌"} ${k+1}. ${esc(q.type==="dropdown"?q.q.replace("{{}}","_____"):q.q).slice(0,140)}</summary>
+   ${P?`<p class="muted" style="font-size:13px">Passage: ${esc(P.title)}</p>`:""}
+   <p><b>Your answer:</b> ${esc(answerText(q,it.ans))}<br><b>Correct answer:</b> ${esc(correctText(q))}</p><p>${esc(q.exp)}</p></details>`;}).join("")}`;
+}
+
+// ---------- history ----------
+function renderHistory(){
+  setNav("");
+  const h=store.history.slice().reverse();
+  $("#view").innerHTML=`<button class="linkbtn" onclick="go('home')">← Home</button><h1 style="margin-top:4px">📊 Your history</h1>
+  <div class="card">${Object.entries(SUBJECTS).map(([k,s])=>{const st=subjStats(k); return `<div class="trow"><div class="lbl"><span>${s.ico} ${s.name}</span><span>Best ${st.best||"—"}</span></div><div class="bar" style="--c:${s.color}"><i style="width:${st.best?st.best-100:0}%"></i></div></div>`;}).join("")}
+  <p class="muted" style="font-size:13px">Bar = best estimated score (100–200). Aim for 145+ in every subject.</p></div>
+  ${h.length?h.map(r=>{const S=SUBJECTS[r.subject]; return `<div class="hist"><span class="sc" style="color:${r.score>=145?"var(--good)":"var(--bad)"}">${r.score}</span><div style="flex:1"><b>${S.ico} ${S.name}</b> · ${r.mode==="quick"?"Quick":r.mode==="full"?"Full-length":r.mode==="review"?"Review":"Practice"}${r.topic?" · "+esc(r.topic):""}<div class="muted" style="font-size:13px">${new Date(r.date).toLocaleString()} · ${r.correct}/${r.total} correct</div></div></div>`;}).join(""):`<p class="muted">No tests yet. Pick a subject and give it a shot!</p>`}
+  <button class="btn ghost" style="margin-top:24px" onclick="resetAll()">🗑 Reset all progress</button>`;
+}
+function resetAll(){ if(confirm("Erase all history and missed questions on this device?")){ store={history:[],missed:{},stats:{},theme:store.theme}; save(); go("home"); } }
+
+// ---------- Texas info ----------
+function renderInfo(){
+  setNav("");
+  $("#view").innerHTML=`<button class="linkbtn" onclick="go('home')">← Home</button>
+  <div class="info"><h1 style="margin-top:4px">🤠 Getting your GED in Texas</h1>
+  <p class="lead">Facts checked November 2026 from the Texas Education Agency (TEA) and GED.com. Rules and prices can change — confirm on GED.com before you book.</p>
+  <div class="card"><h3 style="margin-top:0">📋 The test</h3><ul>
+   <li>Texas uses the <b>GED® test</b>. (HiSET stopped being offered in Texas after Aug 31, 2021.)</li>
+   <li><b>4 subjects</b>, taken separately, in any order: Math, Reasoning Through Language Arts, Social Studies, Science.</li>
+   <li>Score <b>145 or higher on each subject</b> (scale 100–200) to pass. <b>165–174</b> = College Ready; <b>175–200</b> = College Ready + Credit (may earn up to 10 college credit hours).</li>
+   <li>You can test in English or Spanish, at a test center or online at home.</li></ul></div>
+  <div class="card"><h3 style="margin-top:0">⏱️ Subjects & time</h3>
+   <table class="dt"><tr><th>Subject</th><th>Time</th><th>Notes</th></tr>
+   <tr><td>Math</td><td>115 min</td><td>Part 1 no calculator; Part 2 TI-30XS (on-screen, or your own at a test center). Formula sheet provided.</td></tr>
+   <tr><td>Language Arts</td><td>150 min</td><td>Includes a 10-min break and a 45-min essay.</td></tr>
+   <tr><td>Social Studies</td><td>70 min</td><td>No break. Calculator allowed.</td></tr>
+   <tr><td>Science</td><td>90 min</td><td>No break. Calculator allowed.</td></tr></table>
+   <p class="muted" style="font-size:14px">Question types: multiple choice, drop-down, fill-in-the-blank, drag-and-drop, and select-an-area. GED doesn't publish a fixed number of questions per test.</p></div>
+  <div class="card"><h3 style="margin-top:0">✅ Who can test</h3><ul>
+   <li>Age <b>18+</b>, a Texas resident, not enrolled in high school, and no diploma from an accredited high school.</li>
+   <li>Bring a valid government photo ID (driver license/learner permit, DPS ID, passport, military ID…). Student IDs and photocopies don't count.</li>
+   <li><b>Age 17:</b> allowed with parent/guardian permission, if not enrolled in school (official withdrawal). Start registration on GED.com; the parent submits a TEA Help Desk ticket (about 2–3 business days).</li>
+   <li><b>Age 16:</b> only if in state-agency care, under a qualifying court order, in Job Corps, or in the Texas ChalleNGe Academy.</li>
+   <li>Under 18 testing online: a parent/guardian must be present at check-in with ID.</li></ul></div>
+  <div class="card"><h3 style="margin-top:0">💵 Cost & retakes</h3>
+   <table class="dt"><tr><th></th><th>Test center</th><th>Online</th></tr>
+   <tr><td>Per subject</td><td>$36.25</td><td>$42.25</td></tr><tr><td>All 4</td><td>$145</td><td>$169</td></tr>
+   <tr><td>Retake</td><td>$16.25 (2 discounted retakes per subject, within 365 days)</td><td>$42.25 (no discount)</td></tr>
+   <tr><td>Waiting</td><td>No wait for first 2 retakes; 60 days after 3 attempts (resets Jan 1)</td><td>One retake, then 60 days</td></tr></table>
+   <p class="muted" style="font-size:14px">Age 21+? Texas's HSE Subsidy Program may pay test fees while funding lasts — ask a local Adult Education & Literacy (AEL) program.</p></div>
+  <div class="card"><h3 style="margin-top:0">🎯 GED Ready® (official practice test)</h3><ul>
+   <li>$7.99 per subject or $25.99 for all four, on GED.com. Half the length of the real test.</li>
+   <li>Results: <b>Likely to Pass</b> (145–200), Too Close to Call (134–144), Not Likely to Pass (100–133).</li>
+   <li><b>Required for online testing:</b> a "Likely to Pass" score in that subject within the last 60 days. Not required at a test center.</li></ul></div>
+  <div class="card"><h3 style="margin-top:0">📍 Free help in Wichita Falls</h3><ul>
+   <li><b>Region 9 ESC Adult Education & Literacy</b> — free GED prep classes (morning, evening, and Zoom). 301 Loop 11, Wichita Falls · 940-322-6928 · adulted@esc9.net. (Not a testing site.)</li>
+   <li><b>Wichita Adult Literacy Council</b> — free one-on-one GED tutoring. 2301 Kell East Blvd, Suite 218 · 940-766-1954.</li>
+   <li>Find an official test center with the locator on GED.com.</li></ul></div>
+  <div class="card"><h3 style="margin-top:0">🎓 After you pass</h3><ul>
+   <li>You earn the <b>Texas Certificate of High School Equivalency (TxCHSE)</b>.</li>
+   <li>TEA emails the certificate as a PDF about 3 business days after your final test, to the email you registered with.</li>
+   <li>Extra copies: TEA's Certificate/Transcript Search — $5 for a PDF certificate + transcript; verification letter is free.</li></ul></div>
+  <div class="card src"><b>Sources</b><br>
+   TEA – Eligibility: <a href="https://tea.texas.gov/student-readiness-and-high-school/certificate-high-school-equivalency/eligibility-requirements-high-school-equivalency-testing">tea.texas.gov/…/eligibility-requirements-high-school-equivalency-testing</a><br>
+   TEA – 16/17-year-olds: <a href="https://tea.texas.gov/student-readiness-and-high-school/certificate-high-school-equivalency/exception-forms-16-and-17-year-olds-take-ged-exams">tea.texas.gov/…/exception-forms-16-and-17-year-olds-take-ged-exams</a><br>
+   TEA – Fees & retakes: <a href="https://tea.texas.gov/student-readiness-and-high-school/certificate-high-school-equivalency/ged-test-information">tea.texas.gov/…/ged-test-information</a><br>
+   TEA – HiSET ended: <a href="https://tea.texas.gov/student-assessment/certificate-of-high-school-equivalency/how-to-become-a-high-school-equivalency-testing-center">tea.texas.gov/…/how-to-become-a-high-school-equivalency-testing-center</a><br>
+   TEA – Certificates: <a href="https://tea.texas.gov/student-readiness-and-high-school/certificate-high-school-equivalency/certificate-and-transcript-search-information">tea.texas.gov/…/certificate-and-transcript-search-information</a><br>
+   GED.com – Texas: <a href="https://www.ged.com/policies/texas.html">ged.com/policies/texas.html</a><br>
+   GED.com – Subjects: <a href="https://www.ged.com/about-test/test-subjects.html">ged.com/about-test/test-subjects.html</a><br>
+   GED.com – Scores: <a href="https://www.ged.com/about-test/scores.html">ged.com/about-test/scores.html</a><br>
+   GED.com – GED Ready: <a href="https://www.ged.com/faqs/ged-ready.html">ged.com/faqs/ged-ready.html</a><br>
+   Region 9 ESC AEL: <a href="https://www.esc9.net/191734_3">esc9.net/191734_3</a> · WALC: <a href="https://www.wfwalc.org/whatwedo.html">wfwalc.org</a></div>
+  </div>`;
+}
+
+// ---------- modals: calculator & formulas ----------
+function openModal(html){ $("#sheet").innerHTML=html; $("#modal").hidden=false; }
+function closeModal(){ $("#modal").hidden=true; $("#sheet").innerHTML=""; }
+let calcExpr="";
+function openCalc(){ calcExpr=""; openModal(`<div class="shead"><h3>🧮 Calculator</h3><button class="iconbtn" onclick="closeModal()" aria-label="Close">✕</button></div>
+ <div class="calc"><div class="disp"><div class="expr" id="cexpr">&nbsp;</div><div class="res" id="cres">0</div></div><div class="keys">
+ ${[["C","clr"],["(",""],[")",""],["⌫","bs"],["÷","op"],["7",""],["8",""],["9",""],["x²","sq"],["×","op"],["4",""],["5",""],["6",""],["√","sqrt"],["−","op"],["1",""],["2",""],["3",""],["π","pi"],["+","op"],["0",""],[".",""],["(−)","neg"],["^","op"],["=","eq"]]
+   .map(([k,c])=>`<button class="${c==="op"?"op":c==="eq"?"eq":""}" onclick="calcKey('${k}')">${k}</button>`).join("")}</div>
+ <p class="muted" style="font-size:12.5px;margin-bottom:0">Simple practice calculator. The real test uses the TI-30XS MultiView.</p></div>`); }
+function calcKey(k){
+  if(k==="C") calcExpr=""; else if(k==="⌫") calcExpr=calcExpr.slice(0,-1);
+  else if(k==="="){ const r=calcEval(calcExpr); $("#cres").textContent=r; $("#cexpr").textContent=calcExpr+" ="; if(r!=="Error") calcExpr=String(r); return; }
+  else if(k==="x²") calcExpr+="^2"; else if(k==="√") calcExpr+="√("; else if(k==="(−)") calcExpr+="-"; else calcExpr+=k;
+  $("#cexpr").textContent=calcExpr||"\u00a0"; const r=calcEval(calcExpr); $("#cres").textContent = (r==="Error"||calcExpr==="")?($("#cres").textContent||"0"):r;
+}
+// tiny recursive-descent parser (no eval)
+function calcEval(src){ try{
+  const s=src.replace(/×/g,"*").replace(/÷/g,"/").replace(/−/g,"-"); let i=0;
+  const peek=()=>s[i], eat=c=>{ if(s[i]===c){i++;return true;} return false; };
+  function expr(){ let v=term(); for(;;){ if(eat("+")) v+=term(); else if(eat("-")) v-=term(); else return v; } }
+  function term(){ let v=unary(); for(;;){ if(eat("*")) v*=unary(); else if(eat("/")){ const d=unary(); v/=d; } else if(peek()==="("||peek()==="√"||peek()==="π"){ v*=unary(); } else return v; } }
+  function unary(){ if(eat("-")) return -unary(); if(eat("+")) return unary(); return power(); }
+  function power(){ const b=primary(); if(eat("^")) return Math.pow(b, unary()); return b; }
+  function primary(){ if(eat("(")){ const v=expr(); eat(")"); return v; } if(eat("√")){ return Math.sqrt(primary()); } if(eat("π")) return Math.PI;
+    const m=/^\d*\.?\d+|^\d+\.?/.exec(s.slice(i)); if(!m) throw 0; i+=m[0].length; return parseFloat(m[0]); }
+  const v=expr(); if(i<s.length || !isFinite(v)) throw 0; return +v.toPrecision(12);
+ }catch(e){ return "Error"; } }
+function openFormulas(){ openModal(`<div class="shead"><h3>📄 Formula sheet</h3><button class="iconbtn" onclick="closeModal()" aria-label="Close">✕</button></div>
+ <div class="fs"><h3>Area</h3><table>
+ <tr><td>Parallelogram</td><td>A = bh</td></tr><tr><td>Rectangle</td><td>A = lw</td></tr><tr><td>Triangle</td><td>A = ½bh</td></tr><tr><td>Trapezoid</td><td>A = ½h(b₁ + b₂)</td></tr><tr><td>Circle</td><td>A = πr² · C = 2πr = πd</td></tr></table>
+ <h3>Surface area (SA) & volume (V)</h3><table>
+ <tr><td>Rectangular prism</td><td>SA = 2lw + 2lh + 2wh · V = lwh</td></tr><tr><td>Right prism</td><td>SA = ph + 2B · V = Bh</td></tr>
+ <tr><td>Cylinder</td><td>SA = 2πrh + 2πr² · V = πr²h</td></tr><tr><td>Pyramid</td><td>SA = ½ps + B · V = ⅓Bh</td></tr>
+ <tr><td>Cone</td><td>SA = πrs + πr² · V = ⅓πr²h</td></tr><tr><td>Sphere</td><td>SA = 4πr² · V = (4/3)πr³</td></tr></table>
+ <p class="muted" style="font-size:13px">p = perimeter of base, B = area of base, s = slant height, π ≈ 3.14</p>
+ <h3>Algebra</h3><table>
+ <tr><td>Slope</td><td>m = (y₂ − y₁) / (x₂ − x₁)</td></tr><tr><td>Slope-intercept</td><td>y = mx + b</td></tr><tr><td>Point-slope</td><td>y − y₁ = m(x − x₁)</td></tr>
+ <tr><td>Standard form (quadratic)</td><td>y = ax² + bx + c</td></tr><tr><td>Quadratic formula</td><td>x = (−b ± √(b² − 4ac)) / 2a</td></tr>
+ <tr><td>Pythagorean theorem</td><td>a² + b² = c²</td></tr><tr><td>Simple interest</td><td>I = prt</td></tr><tr><td>Distance</td><td>d = rt</td></tr><tr><td>Total cost</td><td>number of units × price per unit</td></tr></table>
+ <h3>Data</h3><table><tr><td>Mean</td><td>sum of values ÷ number of values</td></tr><tr><td>Median</td><td>middle value when sorted (average the two middle values if even)</td></tr><tr><td>Range</td><td>greatest − least</td></tr></table></div>`); }
+
+// ---------- boot ----------
+document.addEventListener("keydown",e=>{ if(e.key==="Escape") closeModal(); });
+applyTheme(); go("home");
+window.__GED = {QUESTIONS, PASSAGES, SUBJECTS, isCorrect, estScore, parseNum, calcEval, get session(){return session;}, get store(){return store;}};
+</script>
+</body>
+</html>
